@@ -152,37 +152,48 @@ class _FeedScreenState extends State<FeedScreen> {
           Expanded(
             child: state.loading
                 ? const Center(child: CircularProgressIndicator())
-                : state.error != null
-                    ? Center(child: Text(state.error!))
-                    : list.isEmpty
-                        ? Center(
-                            child: Padding(
-                              padding: const EdgeInsets.all(32),
-                              child: Text(
-                                cats.isEmpty
-                                    ? 'All categories are turned off in Settings.'
-                                    : 'No notifications match your search.',
-                                textAlign: TextAlign.center,
-                                style: const TextStyle(
-                                    color: AppColors.textSecondary),
-                              ),
+                // Pull down to download the latest notifications.
+                : RefreshIndicator(
+                    color: AppColors.primary,
+                    onRefresh: () async {
+                      final ok = await state.refresh();
+                      if (!ok && context.mounted) {
+                        ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+                            content: Text(
+                                'Could not refresh. Showing the last loaded data.')));
+                      }
+                    },
+                    child: ListView(
+                      // Always scrollable, so pull-down works even when empty.
+                      physics: const AlwaysScrollableScrollPhysics(),
+                      keyboardDismissBehavior:
+                          ScrollViewKeyboardDismissBehavior.onDrag,
+                      padding: const EdgeInsets.fromLTRB(20, 16, 20, 8),
+                      children: [
+                        if (state.error != null || list.isEmpty)
+                          Padding(
+                            padding: const EdgeInsets.all(32),
+                            child: Text(
+                              state.error ??
+                                  (cats.isEmpty
+                                      ? 'All categories are turned off in Settings.'
+                                      : 'No notifications match your search.'),
+                              textAlign: TextAlign.center,
+                              style: const TextStyle(
+                                  color: AppColors.textSecondary),
                             ),
-                          )
-                        : ListView(
-                            keyboardDismissBehavior:
-                                ScrollViewKeyboardDismissBehavior.onDrag,
-                            padding: const EdgeInsets.fromLTRB(20, 16, 20, 8),
-                            children: [
-                              if (today.isNotEmpty) ...[
-                                const SectionLabel('TODAY'),
-                                ...today.map(NotificationCard.new),
-                              ],
-                              if (earlier.isNotEmpty) ...[
-                                const SectionLabel('EARLIER'),
-                                ...earlier.map(NotificationCard.new),
-                              ],
-                            ],
                           ),
+                        if (today.isNotEmpty) ...[
+                          const SectionLabel('TODAY'),
+                          ...today.map(NotificationCard.new),
+                        ],
+                        if (earlier.isNotEmpty) ...[
+                          const SectionLabel('EARLIER'),
+                          ...earlier.map(NotificationCard.new),
+                        ],
+                      ],
+                    ),
+                  ),
           ),
         ],
       ),

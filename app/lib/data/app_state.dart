@@ -44,18 +44,21 @@ class AppState extends ChangeNotifier {
   }
 
   /// 2. Download the latest file. If it fails (offline), keep what we have.
-  Future<void> refresh() async {
+  /// Returns true if fresh data was downloaded.
+  Future<bool> refresh() async {
     try {
       final res =
           await http.get(Uri.parse(dataUrl)).timeout(const Duration(seconds: 15));
-      if (res.statusCode != 200) return;
+      if (res.statusCode != 200) return false;
       final body = utf8.decode(res.bodyBytes);
       _apply(body); // throws if the file is broken, so the cache isn't replaced
       await _prefs.setString('data_cache', body);
       error = null;
       notifyListeners();
+      return true;
     } catch (_) {
       // Offline or server problem: keep showing the last loaded data.
+      return false;
     }
   }
 
