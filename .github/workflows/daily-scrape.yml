@@ -1,0 +1,36 @@
+# Runs the scraper once a day and saves new notifications to the repo.
+# The app downloads data/notifications.json from this repository.
+name: Daily scrape
+
+on:
+  schedule:
+    - cron: "30 3 * * *"   # every day at 03:30 UTC = 9:00 AM India time
+  workflow_dispatch: {}     # allows a manual run from the Actions tab
+
+permissions:
+  contents: write           # needed to commit the updated data file
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run scraper
+        id: scrape
+        continue-on-error: true   # still save results from sites that worked
+        run: python3 scraper/run.py
+
+      - name: Commit updated data
+        run: |
+          git config user.name "exam-alerts-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/notifications.json
+          git diff --cached --quiet || git commit -m "Daily update: $(date -u +%F)"
+          git push
+
+      - name: Report if a website failed
+        if: steps.scrape.outcome == 'failure'
+        run: |
+          echo "One or more websites failed. See the 'Run scraper' step above."
+          exit 1   # marks the run red, so GitHub emails the repo owner

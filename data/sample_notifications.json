@@ -1,0 +1,13 @@
+{
+  "is_sample": true,
+  "notifications": [
+    {"id": "sample-ssc-001", "category": "SSC", "title": "Sample: SSC graduate-level exam 2026 notification released", "posted_date": "2026-12-10", "applications_open": "2026-12-12", "last_date": "2027-01-04", "source": "example.com (sample)", "link": "https://example.com/sample/ssc-001", "summary": "This is sample data for testing the app. It is not a real notification."},
+    {"id": "sample-bank-001", "category": "Banking", "title": "Sample: Bank PO recruitment – applications open", "posted_date": "2026-12-10", "last_date": "2026-12-30", "source": "example.com (sample)", "link": "https://example.com/sample/bank-001", "summary": "This is sample data for testing the app. It is not a real notification."},
+    {"id": "sample-rail-001", "category": "Railways", "title": "Sample: Railway group D – exam date announced", "posted_date": "2026-12-09", "source": "example.com (sample)", "link": "https://example.com/sample/rail-001", "summary": "This is sample data for testing the app. It is not a real notification."},
+    {"id": "sample-upsc-001", "category": "UPSC", "title": "Sample: Civil services prelims 2027 – notice published", "posted_date": "2026-12-08", "last_date": "2027-01-20", "source": "example.com (sample)", "link": "https://example.com/sample/upsc-001", "summary": "This is sample data for testing the app. It is not a real notification."},
+    {"id": "sample-ssc-002", "category": "SSC", "title": "Sample: SSC stenographer exam – admit cards available", "posted_date": "2026-12-05", "source": "example.com (sample)", "link": "https://example.com/sample/ssc-002"},
+    {"id": "sample-bank-002", "category": "Banking", "title": "Sample: Bank clerk mains result declared", "posted_date": "2026-12-03", "source": "example.com (sample)", "link": "https://example.com/sample/bank-002", "summary": "This is sample data for testing the app. It is not a real notification."},
+    {"id": "sample-psc-001", "category": "State PSC", "title": "Sample: State PSC assistant engineer recruitment", "posted_date": "2026-12-01", "applications_open": "2026-12-02", "last_date": "2026-12-28", "source": "example.com (sample)", "link": "https://example.com/sample/psc-001", "summary": "This is sample data for testing the app. It is not a real notification."},
+    {"id": "sample-rail-002", "category": "Railways", "title": "Sample: Railway technician posts – last date extended", "posted_date": "2026-11-28", "last_date": "2026-12-20", "source": "example.com (sample)", "link": "https://example.com/sample/rail-002"}
+  ]
+}
