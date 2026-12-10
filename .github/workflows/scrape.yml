@@ -1,10 +1,10 @@
-# Runs the scraper once a day and saves new notifications to the repo.
+# Runs the scraper once an hour and saves new notifications to the repo.
 # The app downloads data/notifications.json from this repository.
-name: Daily scrape
+name: Hourly scrape
 
 on:
   schedule:
-    - cron: "30 3 * * *"   # every day at 03:30 UTC = 9:00 AM India time
+    - cron: "17 * * * *"   # every hour at :17 (GitHub is busiest at :00)
   workflow_dispatch: {}     # allows a manual run from the Actions tab
 
 permissions:
@@ -26,7 +26,7 @@ jobs:
           git config user.name "exam-alerts-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/notifications.json
-          git diff --cached --quiet || git commit -m "Daily update: $(date -u +%F)"
+          git diff --cached --quiet || git commit -m "Update: $(date -u '+%F %H:%M') UTC"
           git push
 
       - name: Report if a website failed

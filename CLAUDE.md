@@ -70,7 +70,7 @@ Phone layout, light theme, rounded cards, 44px minimum touch targets.
 
 ## Important rules
 - Always show the source and a link to the official notification. Never present scraped text as official.
-- Scraper (Phase 2): respect each site's robots.txt and terms, use a polite request rate (once a day), handle a site failing without breaking the others, and keep one small parser per website so a layout change only breaks that one.
+- Scraper (Phase 2): respect each site's robots.txt and terms, use a polite request rate (once an hour; changed from once a day on 10 Dec 2026), handle a site failing without breaking the others, and keep one small parser per website so a layout change only breaks that one.
 
 ## First reply I want from you
 1. The stack you chose and why (two lines).
