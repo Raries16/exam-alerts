@@ -11,4 +11,5 @@ class AppColors {
   static const chipBg = Color(0xFFEAF0FF);
   static const deadline = Color(0xFFB93E00);
   static const summaryText = Color(0xFF3A4456);
+  static const mine = Color(0xFF1E8E3E); // green: user's own entries
 }

@@ -5,6 +5,7 @@ import 'package:flutter/widgets.dart';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'my_entry.dart';
 import 'notification_item.dart';
 
 /// Holds the notifications plus what the user did on this device
@@ -22,6 +23,7 @@ class AppState extends ChangeNotifier {
   Set<String> savedIds = {};
   Set<String> openedIds = {};
   Set<String> hiddenCategories = {};
+  List<MyEntry> myEntries = []; // user's own calendar entries
   late SharedPreferences _prefs;
 
   Future<void> load() async {
@@ -30,6 +32,13 @@ class AppState extends ChangeNotifier {
       savedIds = (_prefs.getStringList('saved') ?? []).toSet();
       openedIds = (_prefs.getStringList('opened') ?? []).toSet();
       hiddenCategories = (_prefs.getStringList('hidden') ?? []).toSet();
+      try {
+        myEntries = (jsonDecode(_prefs.getString('my_entries') ?? '[]') as List)
+            .map((e) => MyEntry.fromJson(e as Map<String, dynamic>))
+            .toList();
+      } catch (_) {
+        myEntries = []; // a broken entry list must not block notifications
+      }
 
       // 1. Show the last downloaded copy (works offline), or the copy
       //    bundled inside the app on first launch.
@@ -104,6 +113,26 @@ class AppState extends ChangeNotifier {
       _prefs.setStringList('opened', openedIds.toList());
       notifyListeners();
     }
+  }
+
+  /// Add a new entry, or replace the one with the same id (edit).
+  void saveEntry(MyEntry e) {
+    myEntries.removeWhere((x) => x.id == e.id);
+    myEntries.add(e);
+    _saveEntries();
+  }
+
+  void deleteEntry(String id) {
+    myEntries.removeWhere((x) => x.id == id);
+    _saveEntries();
+  }
+
+  void _saveEntries() {
+    _prefs.setString(
+      'my_entries',
+      jsonEncode(myEntries.map((e) => e.toJson()).toList()),
+    );
+    notifyListeners();
   }
 
   void setCategoryVisible(String c, bool visible) {

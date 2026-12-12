@@ -1,18 +1,29 @@
 import 'app_state.dart';
 import 'dates.dart';
+import 'my_entry.dart';
 import 'notification_item.dart';
 
-/// One date of a saved notification, shown as a dot on the calendar.
+/// One dot on the calendar: either a date of a saved notification
+/// or one of the user's own entries.
 class SavedDate {
   final DateTime date;
   final String label; // "Posted", "Applications open", "Last date"
   final bool isDeadline;
-  final NotificationItem item;
-  SavedDate(this.date, this.label, this.item, {this.isDeadline = false});
+  final NotificationItem? item; // set for saved notifications
+  final MyEntry? entry; // set for the user's own entries
+  SavedDate(
+    this.date,
+    this.label, {
+    this.item,
+    this.entry,
+    this.isDeadline = false,
+  });
+
+  bool get isMine => entry != null;
 }
 
-/// All known dates of the user's saved notifications. Only dates that
-/// came from the official source are used; nothing is estimated.
+/// Dates of saved notifications (only official dates, nothing estimated)
+/// plus the user's own entries.
 List<SavedDate> savedDates(AppState state) {
   final out = <SavedDate>[];
   for (final i in state.items.where((i) => state.isSaved(i.id))) {
@@ -20,41 +31,57 @@ List<SavedDate> savedDates(AppState state) {
     // Some sources (e.g. IBPS) give no separate posting date, so "posted"
     // equals the opening date: show it once, as "Applications open".
     if (open == null || !isSameDay(open, i.postedDate)) {
-      out.add(SavedDate(i.postedDate, 'Posted', i));
+      out.add(SavedDate(i.postedDate, 'Posted', item: i));
     }
-    if (open != null) out.add(SavedDate(open, 'Applications open', i));
+    if (open != null) out.add(SavedDate(open, 'Applications open', item: i));
     if (i.lastDate != null) {
-      out.add(SavedDate(i.lastDate!, 'Last date', i, isDeadline: true));
+      out.add(SavedDate(i.lastDate!, 'Last date', item: i, isDeadline: true));
     }
   }
-  out.sort((a, b) => a.date.compareTo(b.date));
+  for (final e in state.myEntries) {
+    out.add(SavedDate(e.date, e.type ?? 'My entry', entry: e));
+  }
   return out;
 }
 
-/// Saved items whose last date is today or later, soonest first.
-List<NotificationItem> upcomingDeadlines(AppState state) {
-  final today = DateTime.now();
-  final start = DateTime(today.year, today.month, today.day);
-  return state.items
-      .where(
-        (i) =>
-            state.isSaved(i.id) &&
-            i.lastDate != null &&
-            !i.lastDate!.isBefore(start),
-      )
-      .toList()
-    ..sort((a, b) => a.lastDate!.compareTo(b.lastDate!));
+/// Order for one day's list: own entries first (by time, no time last),
+/// then saved notifications.
+int byDayOrder(SavedDate a, SavedDate b) {
+  if (a.isMine != b.isMine) return a.isMine ? -1 : 1;
+  if (a.isMine) return a.entry!.sortMinutes.compareTo(b.entry!.sortMinutes);
+  return 0;
 }
 
-/// "Today", "Tomorrow" or "9 days left".
-String daysLeft(DateTime d) {
+/// "MY UPCOMING": saved notifications' last dates and own entries,
+/// from today on, soonest first.
+List<SavedDate> myUpcoming(AppState state) {
+  final now = DateTime.now();
+  final today = DateTime(now.year, now.month, now.day);
+  final list =
+      savedDates(state)
+          .where((d) => (d.isDeadline || d.isMine) && !d.date.isBefore(today))
+          .toList()
+        ..sort((a, b) {
+          final c = a.date.compareTo(b.date);
+          return c != 0 ? c : byDayOrder(a, b);
+        });
+  return list;
+}
+
+/// Deadlines: "Closes today" / "Closes tomorrow" / "Closes in 9 days".
+/// Own entries: "Today" / "Tomorrow" / "In 3 days".
+String timeLeft(SavedDate d) {
   final now = DateTime.now();
   final n = DateTime(
-    d.year,
-    d.month,
-    d.day,
+    d.date.year,
+    d.date.month,
+    d.date.day,
   ).difference(DateTime(now.year, now.month, now.day)).inDays;
-  if (n == 0) return 'Closes today';
-  if (n == 1) return 'Closes tomorrow';
-  return '$n days left';
+  final when = n == 0
+      ? 'today'
+      : n == 1
+      ? 'tomorrow'
+      : 'in $n days';
+  if (d.isDeadline) return 'Closes $when';
+  return when[0].toUpperCase() + when.substring(1);
 }

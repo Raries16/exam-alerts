@@ -4,12 +4,15 @@ import 'package:intl/intl.dart';
 import '../data/app_state.dart';
 import '../data/dates.dart';
 import '../data/saved_dates.dart';
+import '../data/time_format.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import 'detail_screen.dart';
+import 'entry_form_screen.dart';
 
 /// Month calendar with dots on the dates of saved notifications.
 /// Blue dot = posted / applications open. Orange dot = last date.
+/// Green dot = the user's own entry.
 class CalendarScreen extends StatefulWidget {
   const CalendarScreen({super.key});
 
@@ -149,6 +152,7 @@ class _CalendarScreenState extends State<CalendarScreen> {
                     children: [
                       _KeyItem(AppColors.primary, 'Posted / applications open'),
                       _KeyItem(AppColors.deadline, 'Last date'),
+                      _KeyItem(AppColors.mine, 'My entries'),
                     ],
                   ),
                 ],
@@ -159,12 +163,37 @@ class _CalendarScreenState extends State<CalendarScreen> {
               padding: const EdgeInsets.symmetric(horizontal: 8),
               child: SectionLabel(formatDate(_selected).toUpperCase()),
             ),
-            if (events.isEmpty)
-              _note('Save notifications to see their dates here.')
-            else if (dayEvents.isEmpty)
-              _note('No saved dates on this day.')
+            if (dayEvents.isEmpty)
+              _note('Nothing on this day.')
             else
               for (final e in dayEvents) _eventRow(e),
+            // Add your own exam on the selected date.
+            Padding(
+              padding: const EdgeInsets.fromLTRB(8, 4, 8, 0),
+              child: SizedBox(
+                height: 48,
+                child: OutlinedButton.icon(
+                  style: OutlinedButton.styleFrom(
+                    foregroundColor: AppColors.primary,
+                    backgroundColor: Colors.white,
+                    side: const BorderSide(color: AppColors.border),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(14),
+                    ),
+                  ),
+                  onPressed: () => Navigator.of(context).push(
+                    MaterialPageRoute(
+                      builder: (_) => EntryFormScreen(date: _selected),
+                    ),
+                  ),
+                  icon: const Icon(Icons.add),
+                  label: const Text(
+                    'Add exam',
+                    style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
+                  ),
+                ),
+              ),
+            ),
           ],
         ),
       ),
@@ -174,8 +203,9 @@ class _CalendarScreenState extends State<CalendarScreen> {
   /// One day in the grid: number, highlight if selected/today, dots below.
   Widget _dayCell(DateTime date, List<SavedDate> events) {
     final onDay = events.where((e) => isSameDay(e.date, date));
-    final hasStart = onDay.any((e) => !e.isDeadline);
+    final hasStart = onDay.any((e) => !e.isDeadline && !e.isMine);
     final hasDeadline = onDay.any((e) => e.isDeadline);
+    final hasMine = onDay.any((e) => e.isMine);
     final selected = isSameDay(date, _selected);
     final today = isSameDay(date, DateTime.now());
 
@@ -227,64 +257,82 @@ class _CalendarScreenState extends State<CalendarScreen> {
     child: Text(text, style: const TextStyle(color: AppColors.textSecondary)),
   );
 
-  /// A saved notification's date on the selected day. Tap opens it.
-  Widget _eventRow(SavedDate e) => Padding(
-    padding: const EdgeInsets.fromLTRB(8, 0, 8, 10),
-    child: Material(
-      color: Colors.white,
-      shape: RoundedRectangleBorder(
-        side: const BorderSide(color: AppColors.border),
-        borderRadius: BorderRadius.circular(16),
-      ),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(16),
-        onTap: () => Navigator.of(
-          context,
-        ).push(MaterialPageRoute(builder: (_) => DetailScreen(item: e.item))),
-        child: Padding(
-          padding: const EdgeInsets.all(14),
-          child: Row(
-            children: [
-              _Dot(e.isDeadline ? AppColors.deadline : AppColors.primary),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      e.label,
-                      style: TextStyle(
-                        fontSize: 12,
-                        fontWeight: FontWeight.w600,
-                        color: e.isDeadline
-                            ? AppColors.deadline
-                            : AppColors.primary,
+  /// One item on the selected day. Tap opens the notice, or the edit
+  /// form for the user's own entry.
+  Widget _eventRow(SavedDate d) {
+    final e = d.entry;
+    final color = d.isMine
+        ? AppColors.mine
+        : d.isDeadline
+        ? AppColors.deadline
+        : AppColors.primary;
+    final details = e == null
+        ? d.item!.source
+        : [
+            if (e.hasTime) formatTime(e.hour!, e.minute!),
+            if (e.centre != null) e.centre!,
+          ].join(' · ');
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(8, 0, 8, 10),
+      child: Material(
+        color: Colors.white,
+        shape: RoundedRectangleBorder(
+          side: const BorderSide(color: AppColors.border),
+          borderRadius: BorderRadius.circular(16),
+        ),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(16),
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute(
+              builder: (_) => e == null
+                  ? DetailScreen(item: d.item!)
+                  : EntryFormScreen(date: e.date, existing: e),
+            ),
+          ),
+          child: Padding(
+            padding: const EdgeInsets.all(14),
+            child: Row(
+              children: [
+                _Dot(color),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        d.label,
+                        style: TextStyle(
+                          fontSize: 12,
+                          fontWeight: FontWeight.w600,
+                          color: color,
+                        ),
                       ),
-                    ),
-                    const SizedBox(height: 2),
-                    Text(
-                      e.item.title,
-                      style: const TextStyle(
-                        fontSize: 14,
-                        fontWeight: FontWeight.w600,
+                      const SizedBox(height: 2),
+                      Text(
+                        e?.name ?? d.item!.title,
+                        style: const TextStyle(
+                          fontSize: 14,
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
-                    ),
-                    Text(
-                      e.item.source,
-                      style: const TextStyle(
-                        fontSize: 12,
-                        color: AppColors.textSecondary,
-                      ),
-                    ),
-                  ],
+                      if (details.isNotEmpty)
+                        Text(
+                          details,
+                          style: const TextStyle(
+                            fontSize: 12,
+                            color: AppColors.textSecondary,
+                          ),
+                        ),
+                    ],
+                  ),
                 ),
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       ),
-    ),
-  );
+    );
+  }
 }
 
 class _Dot extends StatelessWidget {
