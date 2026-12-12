@@ -22,8 +22,9 @@ class NotificationCard extends StatelessWidget {
         color: Colors.transparent,
         child: InkWell(
           borderRadius: BorderRadius.circular(16),
-          onTap: () => Navigator.of(context).push(MaterialPageRoute(
-              builder: (_) => DetailScreen(item: item))),
+          onTap: () => Navigator.of(
+            context,
+          ).push(MaterialPageRoute(builder: (_) => DetailScreen(item: item))),
           child: Ink(
             decoration: cardDecoration(),
             padding: const EdgeInsets.fromLTRB(16, 16, 8, 8),
@@ -38,21 +39,30 @@ class NotificationCard extends StatelessWidget {
                       CategoryChip(item.category),
                       // "New" until opened, then the posted date.
                       state.isOpened(item.id)
-                          ? Text(relativeDate(item.postedDate),
+                          ? Text(
+                              relativeDate(item.postedDate),
                               style: const TextStyle(
-                                  fontSize: 12,
-                                  color: AppColors.textSecondary))
+                                fontSize: 12,
+                                color: AppColors.textSecondary,
+                              ),
+                            )
                           : Container(
                               padding: const EdgeInsets.symmetric(
-                                  horizontal: 8, vertical: 3),
+                                horizontal: 8,
+                                vertical: 3,
+                              ),
                               decoration: BoxDecoration(
-                                  color: AppColors.primary,
-                                  borderRadius: BorderRadius.circular(999)),
-                              child: const Text('New',
-                                  style: TextStyle(
-                                      color: Colors.white,
-                                      fontSize: 11,
-                                      fontWeight: FontWeight.w600)),
+                                color: AppColors.primary,
+                                borderRadius: BorderRadius.circular(999),
+                              ),
+                              child: const Text(
+                                'New',
+                                style: TextStyle(
+                                  color: Colors.white,
+                                  fontSize: 11,
+                                  fontWeight: FontWeight.w600,
+                                ),
+                              ),
                             ),
                     ],
                   ),
@@ -60,33 +70,50 @@ class NotificationCard extends StatelessWidget {
                 const SizedBox(height: 10),
                 Padding(
                   padding: const EdgeInsets.only(right: 8),
-                  child: Text(item.title,
-                      style: const TextStyle(
-                          fontSize: 16,
-                          fontWeight: FontWeight.w600,
-                          height: 1.35)),
+                  child: Text(
+                    item.title,
+                    style: const TextStyle(
+                      fontSize: 16,
+                      fontWeight: FontWeight.w600,
+                      height: 1.35,
+                    ),
+                  ),
                 ),
                 Row(
                   children: [
                     if (item.lastDate != null) ...[
-                      const Icon(Icons.calendar_today_outlined,
-                          size: 16, color: AppColors.deadline),
+                      const Icon(
+                        Icons.calendar_today_outlined,
+                        size: 16,
+                        color: AppColors.deadline,
+                      ),
                       const SizedBox(width: 6),
-                      Text('Last date: ${formatDate(item.lastDate!)}',
+                      Expanded(
+                        child: Text(
+                          'Last date: ${formatDate(item.lastDate!)}',
                           style: const TextStyle(
-                              color: AppColors.deadline,
-                              fontSize: 13,
-                              fontWeight: FontWeight.w500)),
+                            color: AppColors.deadline,
+                            fontSize: 13,
+                            fontWeight: FontWeight.w500,
+                          ),
+                        ),
+                      ),
                     ],
-                    const Spacer(),
+                    if (item.lastDate == null) const Spacer(),
                     IconButton(
-                      tooltip: saved ? 'Remove from saved' : 'Save notification',
-                      constraints:
-                          const BoxConstraints(minWidth: 44, minHeight: 44),
-                      icon: Icon(saved ? Icons.bookmark : Icons.bookmark_border,
-                          color: saved
-                              ? AppColors.primary
-                              : AppColors.textSecondary),
+                      tooltip: saved
+                          ? 'Remove from saved'
+                          : 'Save notification',
+                      constraints: const BoxConstraints(
+                        minWidth: 44,
+                        minHeight: 44,
+                      ),
+                      icon: Icon(
+                        saved ? Icons.bookmark : Icons.bookmark_border,
+                        color: saved
+                            ? AppColors.primary
+                            : AppColors.textSecondary,
+                      ),
                       onPressed: () => state.toggleSaved(item.id),
                     ),
                   ],

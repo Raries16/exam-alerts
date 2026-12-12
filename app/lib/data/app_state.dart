@@ -34,7 +34,9 @@ class AppState extends ChangeNotifier {
       // 1. Show the last downloaded copy (works offline), or the copy
       //    bundled inside the app on first launch.
       final cached = _prefs.getString('data_cache');
-      _apply(cached ?? await rootBundle.loadString('assets/notifications.json'));
+      _apply(
+        cached ?? await rootBundle.loadString('assets/notifications.json'),
+      );
     } catch (e) {
       error = 'Could not load notifications.';
     }
@@ -47,8 +49,9 @@ class AppState extends ChangeNotifier {
   /// Returns true if fresh data was downloaded.
   Future<bool> refresh() async {
     try {
-      final res =
-          await http.get(Uri.parse(dataUrl)).timeout(const Duration(seconds: 15));
+      final res = await http
+          .get(Uri.parse(dataUrl))
+          .timeout(const Duration(seconds: 15));
       if (res.statusCode != 200) return false;
       final body = utf8.decode(res.bodyBytes);
       _apply(body); // throws if the file is broken, so the cache isn't replaced
@@ -64,12 +67,13 @@ class AppState extends ChangeNotifier {
 
   void _apply(String raw) {
     final json = jsonDecode(raw) as Map<String, dynamic>;
-    final list = (json['notifications'] as List)
-        .whereType<Map<String, dynamic>>()
-        .map(NotificationItem.fromJson)
-        .whereType<NotificationItem>()
-        .toList()
-      ..sort((a, b) => b.postedDate.compareTo(a.postedDate));
+    final list =
+        (json['notifications'] as List)
+            .whereType<Map<String, dynamic>>()
+            .map(NotificationItem.fromJson)
+            .whereType<NotificationItem>()
+            .toList()
+          ..sort((a, b) => b.postedDate.compareTo(a.postedDate));
     isSampleData = json['is_sample'] == true;
     items = list;
   }
@@ -111,8 +115,11 @@ class AppState extends ChangeNotifier {
 
 /// Lets any screen read the AppState and rebuild when it changes.
 class AppStateScope extends InheritedNotifier<AppState> {
-  const AppStateScope({super.key, required AppState state, required super.child})
-      : super(notifier: state);
+  const AppStateScope({
+    super.key,
+    required AppState state,
+    required super.child,
+  }) : super(notifier: state);
 
   static AppState of(BuildContext context) =>
       context.dependOnInheritedWidgetOfExactType<AppStateScope>()!.notifier!;

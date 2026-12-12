@@ -10,15 +10,20 @@ class CategoryChip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-        decoration: BoxDecoration(
-            color: AppColors.chipBg, borderRadius: BorderRadius.circular(999)),
-        child: Text(label,
-            style: const TextStyle(
-                color: AppColors.primary,
-                fontSize: 12,
-                fontWeight: FontWeight.w600)),
-      );
+    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+    decoration: BoxDecoration(
+      color: AppColors.chipBg,
+      borderRadius: BorderRadius.circular(999),
+    ),
+    child: Text(
+      label,
+      style: const TextStyle(
+        color: AppColors.primary,
+        fontSize: 12,
+        fontWeight: FontWeight.w600,
+      ),
+    ),
+  );
 }
 
 /// Small label shown while the app uses fake sample data.
@@ -32,13 +37,17 @@ class SampleDataLabel extends StatelessWidget {
       margin: const EdgeInsets.only(top: 6),
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
       decoration: BoxDecoration(
-          border: Border.all(color: AppColors.deadline),
-          borderRadius: BorderRadius.circular(999)),
-      child: const Text('Sample data',
-          style: TextStyle(
-              color: AppColors.deadline,
-              fontSize: 11,
-              fontWeight: FontWeight.w600)),
+        border: Border.all(color: AppColors.deadline),
+        borderRadius: BorderRadius.circular(999),
+      ),
+      child: const Text(
+        'Sample data',
+        style: TextStyle(
+          color: AppColors.deadline,
+          fontSize: 11,
+          fontWeight: FontWeight.w600,
+        ),
+      ),
     );
   }
 }
@@ -48,30 +57,39 @@ class ScreenHeader extends StatelessWidget {
   final String title;
   final String subtitle;
   final Widget? trailing;
-  const ScreenHeader(
-      {super.key, required this.title, required this.subtitle, this.trailing});
+  const ScreenHeader({
+    super.key,
+    required this.title,
+    required this.subtitle,
+    this.trailing,
+  });
 
   @override
   Widget build(BuildContext context) => Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(title,
-                    style: const TextStyle(
-                        fontSize: 24, fontWeight: FontWeight.w700)),
-                Text(subtitle,
-                    style: const TextStyle(
-                        fontSize: 13, color: AppColors.textSecondary)),
-                const SampleDataLabel(),
-              ],
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [
+      Expanded(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              title,
+              style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w700),
             ),
-          ),
-          if (trailing != null) trailing!,
-        ],
-      );
+            Text(
+              subtitle,
+              style: const TextStyle(
+                fontSize: 13,
+                color: AppColors.textSecondary,
+              ),
+            ),
+            const SampleDataLabel(),
+          ],
+        ),
+      ),
+      if (trailing != null) trailing!,
+    ],
+  );
 }
 
 /// Grey uppercase section heading ("TODAY", "EARLIER", ...).
@@ -81,19 +99,22 @@ class SectionLabel extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Padding(
-        padding: const EdgeInsets.only(top: 4, bottom: 12),
-        child: Text(text,
-            style: const TextStyle(
-                fontSize: 13,
-                fontWeight: FontWeight.w600,
-                color: AppColors.textSecondary,
-                letterSpacing: 0.5)),
-      );
+    padding: const EdgeInsets.only(top: 4, bottom: 12),
+    child: Text(
+      text,
+      style: const TextStyle(
+        fontSize: 13,
+        fontWeight: FontWeight.w600,
+        color: AppColors.textSecondary,
+        letterSpacing: 0.5,
+      ),
+    ),
+  );
 }
 
 /// White rounded card with a light border.
 BoxDecoration cardDecoration() => BoxDecoration(
-      color: AppColors.card,
-      border: Border.all(color: AppColors.border),
-      borderRadius: BorderRadius.circular(16),
-    );
+  color: AppColors.card,
+  border: Border.all(color: AppColors.border),
+  borderRadius: BorderRadius.circular(16),
+);

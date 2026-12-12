@@ -25,10 +25,14 @@ class ExamAlertsApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
-            seedColor: AppColors.primary, surface: AppColors.background),
+          seedColor: AppColors.primary,
+          surface: AppColors.background,
+        ),
         scaffoldBackgroundColor: AppColors.background,
         textTheme: ThemeData.light().textTheme.apply(
-            bodyColor: AppColors.text, displayColor: AppColors.text),
+          bodyColor: AppColors.text,
+          displayColor: AppColors.text,
+        ),
         iconTheme: const IconThemeData(color: AppColors.text),
       ),
       home: const HomeShell(),
@@ -78,11 +82,14 @@ class _HomeShellState extends State<HomeShell> with WidgetsBindingObserver {
           children: [
             Icon(icon, size: 22, color: color),
             const SizedBox(height: 4),
-            Text(label,
-                style: TextStyle(
-                    fontSize: 12,
-                    color: color,
-                    fontWeight: active ? FontWeight.w600 : FontWeight.w500)),
+            Text(
+              label,
+              style: TextStyle(
+                fontSize: 12,
+                color: color,
+                fontWeight: active ? FontWeight.w600 : FontWeight.w500,
+              ),
+            ),
           ],
         ),
       ),
@@ -93,15 +100,15 @@ class _HomeShellState extends State<HomeShell> with WidgetsBindingObserver {
   Widget build(BuildContext context) {
     return Scaffold(
       // IndexedStack keeps each tab's state (e.g. search text) when switching.
-      body: IndexedStack(index: _tab, children: const [
-        FeedScreen(),
-        SavedScreen(),
-        SettingsScreen(),
-      ]),
+      body: IndexedStack(
+        index: _tab,
+        children: const [FeedScreen(), SavedScreen(), SettingsScreen()],
+      ),
       bottomNavigationBar: Container(
         decoration: const BoxDecoration(
-            color: Colors.white,
-            border: Border(top: BorderSide(color: AppColors.border))),
+          color: Colors.white,
+          border: Border(top: BorderSide(color: AppColors.border)),
+        ),
         child: SafeArea(
           child: Padding(
             padding: const EdgeInsets.symmetric(vertical: 8),

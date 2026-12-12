@@ -24,29 +24,31 @@ class _FeedScreenState extends State<FeedScreen> {
   }
 
   Widget _chip(String label, bool selected, VoidCallback onTap) => Padding(
-        padding: const EdgeInsets.only(right: 8),
-        child: Material(
-          color: selected ? AppColors.text : Colors.white,
-          shape: StadiumBorder(
-              side: BorderSide(
-                  color: selected ? AppColors.text : AppColors.border)),
-          child: InkWell(
-            customBorder: const StadiumBorder(),
-            onTap: onTap,
-            child: Container(
-              height: 44,
-              padding: const EdgeInsets.symmetric(horizontal: 18),
-              alignment: Alignment.center,
-              child: Text(label,
-                  style: TextStyle(
-                      fontSize: 14,
-                      color: selected ? Colors.white : AppColors.text,
-                      fontWeight:
-                          selected ? FontWeight.w600 : FontWeight.w500)),
+    padding: const EdgeInsets.only(right: 8),
+    child: Material(
+      color: selected ? AppColors.text : Colors.white,
+      shape: StadiumBorder(
+        side: BorderSide(color: selected ? AppColors.text : AppColors.border),
+      ),
+      child: InkWell(
+        customBorder: const StadiumBorder(),
+        onTap: onTap,
+        child: Container(
+          height: 44,
+          padding: const EdgeInsets.symmetric(horizontal: 18),
+          alignment: Alignment.center,
+          child: Text(
+            label,
+            style: TextStyle(
+              fontSize: 14,
+              color: selected ? Colors.white : AppColors.text,
+              fontWeight: selected ? FontWeight.w600 : FontWeight.w500,
             ),
           ),
         ),
-      );
+      ),
+    ),
+  );
 
   @override
   Widget build(BuildContext context) {
@@ -83,18 +85,26 @@ class _FeedScreenState extends State<FeedScreen> {
                     width: 44,
                     height: 44,
                     decoration: BoxDecoration(
-                        color: Colors.white,
-                        shape: BoxShape.circle,
-                        border: Border.all(color: AppColors.border)),
+                      color: Colors.white,
+                      shape: BoxShape.circle,
+                      border: Border.all(color: AppColors.border),
+                    ),
                     child: IconButton(
                       tooltip: 'Notification settings',
-                      icon: const Icon(Icons.notifications_none,
-                          size: 22, color: AppColors.text),
+                      icon: const Icon(
+                        Icons.notifications_none,
+                        size: 22,
+                        color: AppColors.text,
+                      ),
                       // Push alerts arrive in Phase 3.
                       onPressed: () => ScaffoldMessenger.of(context)
-                          .showSnackBar(const SnackBar(
+                          .showSnackBar(
+                            const SnackBar(
                               content: Text(
-                                  'Alerts will be added in a later version.'))),
+                                'Alerts will be added in a later version.',
+                              ),
+                            ),
+                          ),
                     ),
                   ),
                 ),
@@ -109,26 +119,29 @@ class _FeedScreenState extends State<FeedScreen> {
                     decoration: InputDecoration(
                       hintText: 'Search exams or notifications',
                       hintStyle: const TextStyle(
-                          color: AppColors.textSecondary, fontSize: 14),
+                        color: AppColors.textSecondary,
+                        fontSize: 14,
+                      ),
                       filled: true,
                       fillColor: Colors.white,
-                      contentPadding:
-                          const EdgeInsets.symmetric(horizontal: 14),
+                      contentPadding: const EdgeInsets.symmetric(
+                        horizontal: 14,
+                      ),
                       suffixIcon: q.isEmpty
                           ? null
                           : IconButton(
                               tooltip: 'Clear search',
                               icon: const Icon(Icons.close, size: 20),
-                              onPressed: () =>
-                                  setState(() => _search.clear())),
+                              onPressed: () => setState(() => _search.clear()),
+                            ),
                       enabledBorder: OutlineInputBorder(
-                          borderRadius: BorderRadius.circular(12),
-                          borderSide:
-                              const BorderSide(color: AppColors.border)),
+                        borderRadius: BorderRadius.circular(12),
+                        borderSide: const BorderSide(color: AppColors.border),
+                      ),
                       focusedBorder: OutlineInputBorder(
-                          borderRadius: BorderRadius.circular(12),
-                          borderSide:
-                              const BorderSide(color: AppColors.primary)),
+                        borderRadius: BorderRadius.circular(12),
+                        borderSide: const BorderSide(color: AppColors.primary),
+                      ),
                     ),
                   ),
                 ),
@@ -142,8 +155,11 @@ class _FeedScreenState extends State<FeedScreen> {
               scrollDirection: Axis.horizontal,
               padding: const EdgeInsets.symmetric(horizontal: 20),
               children: [
-                _chip('All', selected == null,
-                    () => setState(() => _selected = null)),
+                _chip(
+                  'All',
+                  selected == null,
+                  () => setState(() => _selected = null),
+                ),
                 for (final c in cats)
                   _chip(c, selected == c, () => setState(() => _selected = c)),
               ],
@@ -158,9 +174,13 @@ class _FeedScreenState extends State<FeedScreen> {
                     onRefresh: () async {
                       final ok = await state.refresh();
                       if (!ok && context.mounted) {
-                        ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+                        ScaffoldMessenger.of(context).showSnackBar(
+                          const SnackBar(
                             content: Text(
-                                'Could not refresh. Showing the last loaded data.')));
+                              'Could not refresh. Showing the last loaded data.',
+                            ),
+                          ),
+                        );
                       }
                     },
                     child: ListView(
@@ -180,7 +200,8 @@ class _FeedScreenState extends State<FeedScreen> {
                                       : 'No notifications match your search.'),
                               textAlign: TextAlign.center,
                               style: const TextStyle(
-                                  color: AppColors.textSecondary),
+                                color: AppColors.textSecondary,
+                              ),
                             ),
                           ),
                         if (today.isNotEmpty) ...[

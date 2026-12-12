@@ -17,7 +17,9 @@ class SettingsScreen extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(20, 20, 20, 20),
         children: [
           const ScreenHeader(
-              title: 'Settings', subtitle: 'Choose what you see'),
+            title: 'Settings',
+            subtitle: 'Choose what you see',
+          ),
           const SizedBox(height: 20),
           const SectionLabel('CATEGORIES'),
           // Material (not a plain box) so the switch rows show tap effects.
@@ -25,23 +27,30 @@ class SettingsScreen extends StatelessWidget {
             color: Colors.white,
             clipBehavior: Clip.antiAlias,
             shape: RoundedRectangleBorder(
-                side: const BorderSide(color: AppColors.border),
-                borderRadius: BorderRadius.circular(16)),
+              side: const BorderSide(color: AppColors.border),
+              borderRadius: BorderRadius.circular(16),
+            ),
             child: Column(
               children: [
                 for (var i = 0; i < cats.length; i++)
-                  Column(children: [
-                    if (i > 0)
-                      const Divider(height: 1, color: AppColors.border),
-                    SwitchListTile(
-                      title: Text(cats[i],
+                  Column(
+                    children: [
+                      if (i > 0)
+                        const Divider(height: 1, color: AppColors.border),
+                      SwitchListTile(
+                        title: Text(
+                          cats[i],
                           style: const TextStyle(
-                              fontSize: 15, fontWeight: FontWeight.w500)),
-                      value: !state.hiddenCategories.contains(cats[i]),
-                      activeTrackColor: AppColors.primary,
-                      onChanged: (v) => state.setCategoryVisible(cats[i], v),
-                    ),
-                  ]),
+                            fontSize: 15,
+                            fontWeight: FontWeight.w500,
+                          ),
+                        ),
+                        value: !state.hiddenCategories.contains(cats[i]),
+                        activeTrackColor: AppColors.primary,
+                        onChanged: (v) => state.setCategoryVisible(cats[i], v),
+                      ),
+                    ],
+                  ),
               ],
             ),
           ),
@@ -58,7 +67,10 @@ class SettingsScreen extends StatelessWidget {
               'before applying.'
               '${state.isSampleData ? '\n\nThis version shows sample data for testing only.' : ''}',
               style: const TextStyle(
-                  fontSize: 14, height: 1.5, color: AppColors.summaryText),
+                fontSize: 14,
+                height: 1.5,
+                color: AppColors.summaryText,
+              ),
             ),
           ),
         ],

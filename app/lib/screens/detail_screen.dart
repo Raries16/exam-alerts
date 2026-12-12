@@ -21,15 +21,19 @@ class _DetailScreenState extends State<DetailScreen> {
     super.initState();
     // Opening the detail removes the "New" badge.
     WidgetsBinding.instance.addPostFrameCallback(
-        (_) => AppStateScope.of(context).markOpened(widget.item.id));
+      (_) => AppStateScope.of(context).markOpened(widget.item.id),
+    );
   }
 
   Future<void> _openLink() async {
-    final ok = await launchUrl(Uri.parse(widget.item.link),
-        mode: LaunchMode.externalApplication);
+    final ok = await launchUrl(
+      Uri.parse(widget.item.link),
+      mode: LaunchMode.externalApplication,
+    );
     if (!ok && mounted) {
-      ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Could not open the link.')));
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('Could not open the link.')));
     }
   }
 
@@ -37,18 +41,28 @@ class _DetailScreenState extends State<DetailScreen> {
       Container(
         padding: const EdgeInsets.symmetric(vertical: 14),
         decoration: BoxDecoration(
-            border: last
-                ? null
-                : const Border(bottom: BorderSide(color: AppColors.border))),
+          border: last
+              ? null
+              : const Border(bottom: BorderSide(color: AppColors.border)),
+        ),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            Text(label,
-                style: const TextStyle(
-                    fontSize: 14, color: AppColors.textSecondary)),
-            Text(value,
-                style: TextStyle(
-                    fontSize: 14, fontWeight: FontWeight.w600, color: color)),
+            Text(
+              label,
+              style: const TextStyle(
+                fontSize: 14,
+                color: AppColors.textSecondary,
+              ),
+            ),
+            Text(
+              value,
+              style: TextStyle(
+                fontSize: 14,
+                fontWeight: FontWeight.w600,
+                color: color,
+              ),
+            ),
           ],
         ),
       );
@@ -80,17 +94,23 @@ class _DetailScreenState extends State<DetailScreen> {
                   IconButton(
                     tooltip: 'Back',
                     iconSize: 24,
-                    constraints:
-                        const BoxConstraints(minWidth: 44, minHeight: 44),
+                    constraints: const BoxConstraints(
+                      minWidth: 44,
+                      minHeight: 44,
+                    ),
                     icon: const Icon(Icons.arrow_back_ios_new),
                     onPressed: () => Navigator.of(context).pop(),
                   ),
                   IconButton(
                     tooltip: saved ? 'Remove from saved' : 'Save notification',
-                    constraints:
-                        const BoxConstraints(minWidth: 44, minHeight: 44),
-                    icon: Icon(saved ? Icons.bookmark : Icons.bookmark_border,
-                        color: saved ? AppColors.primary : AppColors.text),
+                    constraints: const BoxConstraints(
+                      minWidth: 44,
+                      minHeight: 44,
+                    ),
+                    icon: Icon(
+                      saved ? Icons.bookmark : Icons.bookmark_border,
+                      color: saved ? AppColors.primary : AppColors.text,
+                    ),
                     onPressed: () => state.toggleSaved(item.id),
                   ),
                 ],
@@ -104,35 +124,52 @@ class _DetailScreenState extends State<DetailScreen> {
                   children: [
                     CategoryChip(item.category),
                     const SizedBox(height: 12),
-                    Text(item.title,
-                        style: const TextStyle(
-                            fontSize: 24,
-                            fontWeight: FontWeight.w700,
-                            height: 1.3)),
+                    Text(
+                      item.title,
+                      style: const TextStyle(
+                        fontSize: 24,
+                        fontWeight: FontWeight.w700,
+                        height: 1.3,
+                      ),
+                    ),
                     const SizedBox(height: 12),
                     Text(
-                        'Source: ${item.source} · Posted ${formatDate(item.postedDate)}',
-                        style: const TextStyle(
-                            fontSize: 13, color: AppColors.textSecondary)),
+                      'Source: ${item.source} · Posted ${formatDate(item.postedDate)}',
+                      style: const TextStyle(
+                        fontSize: 13,
+                        color: AppColors.textSecondary,
+                      ),
+                    ),
                     const SampleDataLabel(),
                     const SizedBox(height: 16),
                     Container(
                       padding: const EdgeInsets.symmetric(
-                          horizontal: 16, vertical: 4),
+                        horizontal: 16,
+                        vertical: 4,
+                      ),
                       decoration: cardDecoration(),
-                      child: Column(children: [
-                        for (var i = 0; i < rows.length; i++)
-                          _row(rows[i].$1, rows[i].$2,
-                              color: rows[i].$3, last: i == rows.length - 1),
-                      ]),
+                      child: Column(
+                        children: [
+                          for (var i = 0; i < rows.length; i++)
+                            _row(
+                              rows[i].$1,
+                              rows[i].$2,
+                              color: rows[i].$3,
+                              last: i == rows.length - 1,
+                            ),
+                        ],
+                      ),
                     ),
                     if (item.summary != null) ...[
                       const SizedBox(height: 16),
-                      Text(item.summary!,
-                          style: const TextStyle(
-                              fontSize: 14,
-                              height: 1.5,
-                              color: AppColors.summaryText)),
+                      Text(
+                        item.summary!,
+                        style: const TextStyle(
+                          fontSize: 14,
+                          height: 1.5,
+                          color: AppColors.summaryText,
+                        ),
+                      ),
                     ],
                   ],
                 ),
@@ -149,9 +186,12 @@ class _DetailScreenState extends State<DetailScreen> {
                       style: FilledButton.styleFrom(
                         backgroundColor: AppColors.primary,
                         shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(14)),
+                          borderRadius: BorderRadius.circular(14),
+                        ),
                         textStyle: const TextStyle(
-                            fontSize: 15, fontWeight: FontWeight.w600),
+                          fontSize: 15,
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                       onPressed: _openLink,
                       iconAlignment: IconAlignment.end,
@@ -160,10 +200,14 @@ class _DetailScreenState extends State<DetailScreen> {
                     ),
                   ),
                   const SizedBox(height: 10),
-                  const Text('Details may change. Verify on the official website.',
-                      textAlign: TextAlign.center,
-                      style: TextStyle(
-                          fontSize: 12, color: AppColors.textSecondary)),
+                  const Text(
+                    'Details may change. Verify on the official website.',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      fontSize: 12,
+                      color: AppColors.textSecondary,
+                    ),
+                  ),
                 ],
               ),
             ),
