@@ -35,6 +35,8 @@ def scrape():
         item = {
             "id": make_id(SOURCE, m["link"]),
             "category": CATEGORY,
+            "body": org,  # the hiring organisation (agreed)
+            "section_hint": "Latest Job",  # this page lists recruitments
             "title": f"{org} – {details}",
             # IBPS gives no "posted" date; registration start is the
             # earliest official date shown, so we use it.

@@ -75,7 +75,8 @@ class _DetailScreenState extends State<DetailScreen> {
 
     // Only show rows we actually have data for.
     final rows = <(String, String, Color?)>[
-      ('Notification date', formatDate(item.postedDate), null),
+      (item.firstSeen ? 'First seen' : 'Notification date',
+          formatDate(item.postedDate), null),
       if (item.applicationsOpen != null)
         ('Applications open', formatDate(item.applicationsOpen!), null),
       if (item.lastDate != null)
@@ -111,7 +112,7 @@ class _DetailScreenState extends State<DetailScreen> {
                       saved ? Icons.bookmark : Icons.bookmark_border,
                       color: saved ? AppColors.primary : AppColors.text,
                     ),
-                    onPressed: () => state.toggleSaved(item.id),
+                    onPressed: () => state.toggleSaved(item),
                   ),
                 ],
               ),
@@ -122,19 +123,31 @@ class _DetailScreenState extends State<DetailScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    CategoryChip(item.category),
+                    NoticeTags(body: item.body, section: item.section),
                     const SizedBox(height: 12),
                     Text(
-                      item.title,
+                      item.displayTitle,
                       style: const TextStyle(
                         fontSize: 24,
                         fontWeight: FontWeight.w700,
                         height: 1.3,
                       ),
                     ),
+                    // Official title below the short heading (agreed).
+                    if (item.heading != null) ...[
+                      const SizedBox(height: 8),
+                      Text(
+                        'Official title: ${item.title}',
+                        style: const TextStyle(
+                          fontSize: 14,
+                          color: AppColors.summaryText,
+                          height: 1.4,
+                        ),
+                      ),
+                    ],
                     const SizedBox(height: 12),
                     Text(
-                      'Source: ${item.source} · Posted ${formatDate(item.postedDate)}',
+                      'Source: ${item.source} · ${item.firstSeen ? 'First seen' : 'Posted'} ${formatDate(item.postedDate)}',
                       style: const TextStyle(
                         fontSize: 13,
                         color: AppColors.textSecondary,

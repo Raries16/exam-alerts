@@ -36,6 +36,7 @@ def scrape():
         items.append({
             "id": make_id(SOURCE, link),
             "category": CATEGORY,
+            "body": "SSC",
             "title": title,
             "posted_date": posted.strftime("%Y-%m-%d"),
             "source": SOURCE,

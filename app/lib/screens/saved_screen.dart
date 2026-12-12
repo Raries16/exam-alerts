@@ -17,7 +17,7 @@ class SavedScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final state = AppStateScope.of(context);
-    final saved = state.items.where((i) => state.isSaved(i.id)).toList();
+    final saved = state.savedItems;
     final upcoming = myUpcoming(state);
 
     return SafeArea(

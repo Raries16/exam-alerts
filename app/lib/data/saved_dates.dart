@@ -26,7 +26,7 @@ class SavedDate {
 /// plus the user's own entries.
 List<SavedDate> savedDates(AppState state) {
   final out = <SavedDate>[];
-  for (final i in state.items.where((i) => state.isSaved(i.id))) {
+  for (final i in state.savedItems) {
     final open = i.applicationsOpen;
     // Some sources (e.g. IBPS) give no separate posting date, so "posted"
     // equals the opening date: show it once, as "Applications open".

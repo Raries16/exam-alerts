@@ -8,11 +8,29 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'my_entry.dart';
 import 'notification_item.dart';
 
-/// Holds the notifications plus what the user did on this device
-/// (saved, opened, hidden categories). Saved to phone storage.
-/// Data file updated daily by the GitHub job (see .github/workflows).
+/// Data file updated hourly by the GitHub job (see .github/workflows).
+/// (Older app versions read notifications.json, which still updates.)
 const dataUrl =
-    'https://raw.githubusercontent.com/Raries16/exam-alerts/main/data/notifications.json';
+    'https://raw.githubusercontent.com/Raries16/exam-alerts/main/data/notifications_v2.json';
+
+/// Sections in the Feed chip order (agreed).
+const sections = ['Latest Job', 'Admit Card', 'Answer Key', 'Result', 'Other'];
+
+/// Short names for the websites in Settings.
+const sourceNames = {
+  'ssc.gov.in': 'SSC',
+  'ibps.in': 'IBPS',
+  'nta.gov.in': 'NTA',
+  'uppsc.up.nic.in': 'UPPSC',
+  'upsssc.gov.in': 'UPSSSC',
+  'upessc.up.gov.in': 'UPESSC',
+  'rpsc.rajasthan.gov.in': 'RPSC',
+  'rssb.rajasthan.gov.in': 'RSSB',
+  'bpsc.bihar.gov.in': 'BPSC',
+};
+
+/// Holds the notifications plus what the user did on this device
+/// (saved, opened, hidden websites, own entries). Saved to phone storage.
 
 class AppState extends ChangeNotifier {
   List<NotificationItem> items = []; // newest first
@@ -22,7 +40,9 @@ class AppState extends ChangeNotifier {
 
   Set<String> savedIds = {};
   Set<String> openedIds = {};
-  Set<String> hiddenCategories = {};
+  Set<String> hiddenSources = {}; // websites switched off in Settings
+  // Copies of saved notices, so they stay even after leaving the data file.
+  Map<String, NotificationItem> _savedCopies = {};
   List<MyEntry> myEntries = []; // user's own calendar entries
   late SharedPreferences _prefs;
 
@@ -31,7 +51,19 @@ class AppState extends ChangeNotifier {
       _prefs = await SharedPreferences.getInstance();
       savedIds = (_prefs.getStringList('saved') ?? []).toSet();
       openedIds = (_prefs.getStringList('opened') ?? []).toSet();
-      hiddenCategories = (_prefs.getStringList('hidden') ?? []).toSet();
+      // New key: older "hidden categories" choices reset (agreed).
+      hiddenSources = (_prefs.getStringList('hidden_sources') ?? []).toSet();
+      try {
+        final m = jsonDecode(_prefs.getString('saved_items') ?? '{}') as Map;
+        _savedCopies = {
+          for (final e in m.entries)
+            if (NotificationItem.fromJson(e.value as Map<String, dynamic>)
+                case final i?)
+              e.key as String: i,
+        };
+      } catch (_) {
+        _savedCopies = {};
+      }
       try {
         myEntries = (jsonDecode(_prefs.getString('my_entries') ?? '[]') as List)
             .map((e) => MyEntry.fromJson(e as Map<String, dynamic>))
@@ -42,7 +74,7 @@ class AppState extends ChangeNotifier {
 
       // 1. Show the last downloaded copy (works offline), or the copy
       //    bundled inside the app on first launch.
-      final cached = _prefs.getString('data_cache');
+      final cached = _prefs.getString('data_cache_v2');
       _apply(
         cached ?? await rootBundle.loadString('assets/notifications.json'),
       );
@@ -64,7 +96,7 @@ class AppState extends ChangeNotifier {
       if (res.statusCode != 200) return false;
       final body = utf8.decode(res.bodyBytes);
       _apply(body); // throws if the file is broken, so the cache isn't replaced
-      await _prefs.setString('data_cache', body);
+      await _prefs.setString('data_cache_v2', body);
       error = null;
       notifyListeners();
       return true;
@@ -85,26 +117,57 @@ class AppState extends ChangeNotifier {
           ..sort((a, b) => b.postedDate.compareTo(a.postedDate));
     isSampleData = json['is_sample'] == true;
     items = list;
-  }
-
-  /// Categories in the order they first appear in the (newest-first) data.
-  List<String> get allCategories {
-    final seen = <String>[];
-    for (final i in items) {
-      if (!seen.contains(i.category)) seen.add(i.category);
+    // Keep saved copies up to date with the latest official data.
+    var changed = false;
+    for (final i in list) {
+      if (savedIds.contains(i.id)) {
+        _savedCopies[i.id] = i;
+        changed = true;
+      }
     }
-    return seen;
+    if (changed) _storeCopies();
   }
 
-  List<String> get visibleCategories =>
-      allCategories.where((c) => !hiddenCategories.contains(c)).toList();
+  void _storeCopies() => _prefs.setString('saved_items',
+      jsonEncode(_savedCopies.map((k, v) => MapEntry(k, v.toJson()))));
+
+  /// Saved notices, newest first: current data if present, else the copy.
+  List<NotificationItem> get savedItems {
+    final byId = {for (final i in items) i.id: i};
+    return [
+      for (final id in savedIds)
+        if (byId[id] ?? _savedCopies[id] case final i?) i,
+    ]..sort((a, b) => b.postedDate.compareTo(a.postedDate));
+  }
+
+  /// "New" = not opened yet and posted in the last 7 days (agreed).
+  bool isNew(NotificationItem i) {
+    final now = DateTime.now();
+    final weekAgo = DateTime(now.year, now.month, now.day - 6);
+    return !isOpened(i.id) && !i.postedDate.isBefore(weekAgo);
+  }
+
+  /// Websites present in the data, in a fixed order, for Settings.
+  List<String> get allSources {
+    final present = items.map((i) => i.source).toSet();
+    return [
+      ...sourceNames.keys.where(present.contains),
+      ...present.where((s) => !sourceNames.containsKey(s)),
+    ];
+  }
 
   bool isSaved(String id) => savedIds.contains(id);
   bool isOpened(String id) => openedIds.contains(id);
 
-  void toggleSaved(String id) {
-    savedIds.contains(id) ? savedIds.remove(id) : savedIds.add(id);
+  void toggleSaved(NotificationItem item) {
+    if (savedIds.remove(item.id)) {
+      _savedCopies.remove(item.id);
+    } else {
+      savedIds.add(item.id);
+      _savedCopies[item.id] = item;
+    }
     _prefs.setStringList('saved', savedIds.toList());
+    _storeCopies();
     notifyListeners();
   }
 
@@ -135,9 +198,9 @@ class AppState extends ChangeNotifier {
     notifyListeners();
   }
 
-  void setCategoryVisible(String c, bool visible) {
-    visible ? hiddenCategories.remove(c) : hiddenCategories.add(c);
-    _prefs.setStringList('hidden', hiddenCategories.toList());
+  void setSourceVisible(String source, bool visible) {
+    visible ? hiddenSources.remove(source) : hiddenSources.add(source);
+    _prefs.setStringList('hidden_sources', hiddenSources.toList());
     notifyListeners();
   }
 }

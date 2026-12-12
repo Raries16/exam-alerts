@@ -13,3 +13,11 @@ String relativeDate(DateTime d) {
   if (isSameDay(d, now.subtract(const Duration(days: 1)))) return 'Yesterday';
   return formatDate(d);
 }
+
+/// Card/detail date text. Notices the site gave no date for are labelled
+/// "First seen ..." so it's never shown as an official posting date.
+String postedLabel(DateTime d, {bool firstSeen = false}) {
+  final r = relativeDate(d);
+  if (!firstSeen) return r;
+  return 'First seen ${r == 'Today' || r == 'Yesterday' ? r.toLowerCase() : r}';
+}

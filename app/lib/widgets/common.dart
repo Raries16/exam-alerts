@@ -26,6 +26,58 @@ class CategoryChip extends StatelessWidget {
   );
 }
 
+/// Outlined tag for the section, e.g. "Admit Card".
+class SectionTag extends StatelessWidget {
+  final String label;
+  const SectionTag(this.label, {super.key});
+
+  @override
+  Widget build(BuildContext context) => Container(
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
+        decoration: BoxDecoration(
+            color: Colors.white,
+            border: Border.all(color: AppColors.border),
+            borderRadius: BorderRadius.circular(999)),
+        child: Text(label,
+            style: const TextStyle(
+                color: AppColors.text,
+                fontSize: 12,
+                fontWeight: FontWeight.w600)),
+      );
+}
+
+/// Body + section tags shown on cards and detail screens (agreed).
+class NoticeTags extends StatelessWidget {
+  final String body;
+  final String section;
+  const NoticeTags({super.key, required this.body, required this.section});
+
+  @override
+  Widget build(BuildContext context) => Wrap(
+        spacing: 6,
+        runSpacing: 6,
+        children: [
+          if (body.isNotEmpty) CategoryChip(body),
+          SectionTag(section),
+        ],
+      );
+}
+
+/// Blue "New" badge.
+class NewBadge extends StatelessWidget {
+  const NewBadge({super.key});
+
+  @override
+  Widget build(BuildContext context) => Container(
+        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+        decoration: BoxDecoration(
+            color: AppColors.primary, borderRadius: BorderRadius.circular(999)),
+        child: const Text('New',
+            style: TextStyle(
+                color: Colors.white, fontSize: 11, fontWeight: FontWeight.w600)),
+      );
+}
+
 /// Small label shown while the app uses fake sample data.
 class SampleDataLabel extends StatelessWidget {
   const SampleDataLabel({super.key});

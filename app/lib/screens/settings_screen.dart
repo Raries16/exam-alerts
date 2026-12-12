@@ -10,7 +10,7 @@ class SettingsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final state = AppStateScope.of(context);
-    final cats = state.allCategories;
+    final cats = state.allSources; // one switch per website (agreed)
 
     return SafeArea(
       child: ListView(
@@ -21,7 +21,7 @@ class SettingsScreen extends StatelessWidget {
             subtitle: 'Choose what you see',
           ),
           const SizedBox(height: 20),
-          const SectionLabel('CATEGORIES'),
+          const SectionLabel('WEBSITES'),
           // Material (not a plain box) so the switch rows show tap effects.
           Material(
             color: Colors.white,
@@ -45,9 +45,9 @@ class SettingsScreen extends StatelessWidget {
                             fontWeight: FontWeight.w500,
                           ),
                         ),
-                        value: !state.hiddenCategories.contains(cats[i]),
+                        value: !state.hiddenSources.contains(cats[i]),
                         activeTrackColor: AppColors.primary,
-                        onChanged: (v) => state.setCategoryVisible(cats[i], v),
+                        onChanged: (v) => state.setSourceVisible(cats[i], v),
                       ),
                     ],
                   ),

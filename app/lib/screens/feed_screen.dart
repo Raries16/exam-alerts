@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../data/app_state.dart';
 import '../data/dates.dart';
+import '../data/feed_entries.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/notification_card.dart';
@@ -53,23 +54,36 @@ class _FeedScreenState extends State<FeedScreen> {
   @override
   Widget build(BuildContext context) {
     final state = AppStateScope.of(context);
-    final cats = state.visibleCategories;
-    // If the selected category was turned off in Settings, fall back to All.
-    final selected = cats.contains(_selected) ? _selected : null;
+    const cats = sections; // fixed chip order (agreed)
+    final selected = _selected;
     final q = _search.text.trim().toLowerCase();
 
-    // Filter: visible categories, selected chip, then search (title + category).
-    final list = state.items.where((i) {
-      if (state.hiddenCategories.contains(i.category)) return false;
-      if (selected != null && i.category != selected) return false;
-      if (q.isEmpty) return true;
-      return i.title.toLowerCase().contains(q) ||
-          i.category.toLowerCase().contains(q);
+    // Filter: websites on in Settings, selected section chip, then search
+    // (short heading + official title + body). Then group same headings.
+    final shown = state.items.where((i) {
+      if (state.hiddenSources.contains(i.source)) return false;
+      if (selected != null && i.section != selected) return false;
+      return true;
     }).toList();
+    // A group shows if any notice inside matches the search (agreed), so
+    // group first, then keep the groups with a match.
+    final entries = buildEntries(shown)
+        .where((e) => e.items.any((i) => matchesSearch(i, q)))
+        .toList();
+    final allOff = state.items.isNotEmpty &&
+        state.items.every((i) => state.hiddenSources.contains(i.source));
 
+    // Today / This week (last 7 days) / Earlier, by each card's newest notice.
     final now = DateTime.now();
-    final today = list.where((i) => isSameDay(i.postedDate, now)).toList();
-    final earlier = list.where((i) => !isSameDay(i.postedDate, now)).toList();
+    final weekAgo = DateTime(now.year, now.month, now.day - 6);
+    bool isToday(FeedEntry e) => isSameDay(e.newest.postedDate, now);
+    bool inWeek(FeedEntry e) =>
+        !isToday(e) && !e.newest.postedDate.isBefore(weekAgo);
+    final today = entries.where(isToday).toList();
+    final week = entries.where(inWeek).toList();
+    final earlier = entries.where((e) => !isToday(e) && !inWeek(e)).toList();
+    Widget card(FeedEntry e) =>
+        e.isGroup ? GroupCard(e) : NotificationCard(e.newest);
 
     return SafeArea(
       child: Column(
@@ -117,7 +131,7 @@ class _FeedScreenState extends State<FeedScreen> {
                     textInputAction: TextInputAction.search,
                     style: const TextStyle(fontSize: 14),
                     decoration: InputDecoration(
-                      hintText: 'Search exams or notifications',
+                      hintText: 'Search exams, bodies or notices',
                       hintStyle: const TextStyle(
                         color: AppColors.textSecondary,
                         fontSize: 14,
@@ -190,13 +204,13 @@ class _FeedScreenState extends State<FeedScreen> {
                           ScrollViewKeyboardDismissBehavior.onDrag,
                       padding: const EdgeInsets.fromLTRB(20, 16, 20, 8),
                       children: [
-                        if (state.error != null || list.isEmpty)
+                        if (state.error != null || entries.isEmpty)
                           Padding(
                             padding: const EdgeInsets.all(32),
                             child: Text(
                               state.error ??
-                                  (cats.isEmpty
-                                      ? 'All categories are turned off in Settings.'
+                                  (allOff
+                                      ? 'All websites are turned off in Settings.'
                                       : 'No notifications match your search.'),
                               textAlign: TextAlign.center,
                               style: const TextStyle(
@@ -206,11 +220,15 @@ class _FeedScreenState extends State<FeedScreen> {
                           ),
                         if (today.isNotEmpty) ...[
                           const SectionLabel('TODAY'),
-                          ...today.map(NotificationCard.new),
+                          ...today.map(card),
+                        ],
+                        if (week.isNotEmpty) ...[
+                          const SectionLabel('THIS WEEK'),
+                          ...week.map(card),
                         ],
                         if (earlier.isNotEmpty) ...[
                           const SectionLabel('EARLIER'),
-                          ...earlier.map(NotificationCard.new),
+                          ...earlier.map(card),
                         ],
                       ],
                     ),
