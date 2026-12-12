@@ -1,5 +1,6 @@
 # Runs the scraper once an hour and saves new notifications to the repo.
-# The app downloads data/notifications.json from this repository.
+# The app downloads data/notifications_v2.json (older app versions read
+# data/notifications.json, which keeps updating with SSC + IBPS).
 name: Hourly scrape
 
 on:
@@ -8,29 +9,46 @@ on:
   workflow_dispatch: {}     # allows a manual run from the Actions tab
 
 permissions:
-  contents: write           # needed to commit the updated data file
+  contents: write           # needed to commit the updated data files
 
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    env:
+      STATUS_FILE: .cache/status.json   # failures in a row, per website
     steps:
       - uses: actions/checkout@v4
+
+      # Remember each website's failures-in-a-row between hourly runs.
+      - name: Restore failure counts
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: status-${{ github.run_id }}
+          restore-keys: status-
 
       - name: Run scraper
         id: scrape
         continue-on-error: true   # still save results from sites that worked
-        run: python3 scraper/run.py
+        run: mkdir -p .cache && python3 scraper/run.py
+
+      - name: Save failure counts
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache
+          key: status-${{ github.run_id }}
 
       - name: Commit updated data
         run: |
           git config user.name "exam-alerts-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/notifications.json
+          git add data/notifications.json data/notifications_v2.json
           git diff --cached --quiet || git commit -m "Update: $(date -u '+%F %H:%M') UTC"
           git push
 
-      - name: Report if a website failed
+      - name: Report a website down for 6+ hours
         if: steps.scrape.outcome == 'failure'
         run: |
-          echo "One or more websites failed. See the 'Run scraper' step above."
+          echo "A website has failed 6 runs in a row. See the 'Run scraper' step above."
           exit 1   # marks the run red, so GitHub emails the repo owner
