@@ -1,8 +1,8 @@
 {
- "uploaded_at": "2026-12-12T18:47:16+00:00",
+ "uploaded_at": "2026-12-13T16:06:36+00:00",
  "status": {
   "upsssc.gov.in": 0,
-  "upessc.up.gov.in": 2,
+  "upessc.up.gov.in": 0,
   "rpsc.rajasthan.gov.in": 0,
   "rssb.rajasthan.gov.in": 0
  },
@@ -214,20 +214,28 @@
    "last_date": "2026-11-25"
   },
   {
+   "id": "0e94137bcccfbbf8",
+   "body": "UPESSC",
+   "title": "विज्ञापन संख्या 06/2026 PGT (प्रवक्ता) की लिखित परीक्षा दिनांक 15 व 16 दिसम्बर के संबंध में – प्रवेश पत्र (Admit Card) की विज्ञप्ति",
+   "posted_date": "2026-12-13",
+   "source": "upessc.up.gov.in",
+   "link": "https://upessc.up.gov.in/Notice/b569-5ce1-4f3e-a917-48ff.pdf"
+  },
+  {
+   "id": "7dc7b4323fa0ebdc",
+   "body": "UPESSC",
+   "title": "विज्ञापन संख्या 07/2026 TGT (प्रशिक्षित स्नातक) की लिखित परीक्षा दिनांक 23 व 24 दिसम्बर के संबंध में – सिटी स्लिप (City Slip) की विज्ञप्ति",
+   "posted_date": "2026-12-13",
+   "source": "upessc.up.gov.in",
+   "link": "https://upessc.up.gov.in/Notice/11de-2813-4982-bc59-0b18.pdf"
+  },
+  {
    "id": "7067a7b32ee22659",
    "body": "UPESSC",
    "title": "विo संo 05/2026 सहायक अध्यापक सम्बद्ध प्राइमरी (अशासकीय सहायता प्राप्त माध्यमिक विद्यालयों) व बेसिक शिक्षा विभाग के अन्तर्गत सहायक अध्यापक, शहरी (URBAN) की – उत्तर कुंजी (Answer Key) एवं प्रश्न आपत्ति (Qs. Objection) से संबंधित विज्ञप्ति",
    "posted_date": "2026-12-04",
    "source": "upessc.up.gov.in",
    "link": "https://upessc.up.gov.in/Notice/7d40-9825-44f9-3ff9-66b7.pdf"
-  },
-  {
-   "id": "41d04fb9bcee3e84",
-   "body": "UPESSC",
-   "title": "विज्ञापन संख्या 06/2026 PGT (प्रवक्ता) की लिखित परीक्षा दिनांक 15 व 16 दिसम्बर के संबंध में – सिटी स्लिप (City Slip) की विज्ञप्ति",
-   "posted_date": "2026-12-03",
-   "source": "upessc.up.gov.in",
-   "link": "https://upessc.up.gov.in/Notice/114a-19a9-410f-02fb-66a4.pdf"
   },
   {
    "id": "7090d96aab7f4af5",
