@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-13T16:07:05+00:00",
+ "generated_at": "2026-12-13T22:50:02+00:00",
  "notifications": [
   {
    "id": "7dc7b4323fa0ebdc",
@@ -132,17 +132,6 @@
    "link": "https://rssb.rajasthan.gov.in/"
   },
   {
-   "id": "7ccb8b672e9bedcf",
-   "body": "UPPSC",
-   "section": "Result",
-   "title": "RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/ASSISTANT PROFESSOR TRANSFUSION MEDICINE, S-08/118",
-   "heading": null,
-   "posted_date": "2026-12-12",
-   "source": "uppsc.up.nic.in",
-   "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagn3Lnqaz4gdq6pNygydf5ja",
-   "first_seen": true
-  },
-  {
    "id": "733c8dd2209439d8",
    "body": "UPPSC",
    "section": "Result",
@@ -272,17 +261,6 @@
    "posted_date": "2026-12-12",
    "source": "uppsc.up.nic.in",
    "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n",
-   "first_seen": true
-  },
-  {
-   "id": "141789f8798ceed8",
-   "body": "UPPSC",
-   "section": "Result",
-   "title": "RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/ASSISTANT PROFESSOR CARDIOLOGY, S-08/54",
-   "heading": null,
-   "posted_date": "2026-12-12",
-   "source": "uppsc.up.nic.in",
-   "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagn3Lnqaz4gdqx0OkEkFHHmZ",
    "first_seen": true
   },
   {
@@ -3558,18 +3536,6 @@
    "last_date": "2026-12-04"
   },
   {
-   "id": "6a14ec5484f8f0c3",
-   "body": "SBI",
-   "section": "Latest Job",
-   "title": "SBI – Recruitment of Specialist Cadre Officers (Manager (Security) / Deputy Manager (Security))",
-   "heading": "SBI Specialist Cadre Officers / Deputy Manager Recruitment 2026",
-   "posted_date": "2026-11-04",
-   "source": "ibps.in",
-   "link": "https://ibpsreg.ibps.in/sbirscooct26/",
-   "applications_open": "2026-11-04",
-   "last_date": "2026-12-12"
-  },
-  {
    "id": "1f1cc643d9de7032",
    "body": "UPESSC",
    "section": "Other",
@@ -5359,16 +5325,6 @@
    "posted_date": "2026-09-15",
    "source": "nta.gov.in",
    "link": "https://nta.gov.in/cms/uploads/Notice_20260915213027_7c179b0306.pdf"
-  },
-  {
-   "id": "6a4671aeb11b7061",
-   "body": "UPESSC",
-   "section": "Admit Card",
-   "title": "विज्ञापन संख्या 02/2026 – प्राचार्य (अशासकीय अनुदानित सहशिक्षा महाविद्यालयों एवं महिला महाविद्यालयों) की – लिखित परीक्षा के प्रवेश पत्र (Admit Card) की विज्ञप्ति",
-   "heading": null,
-   "posted_date": "2026-09-14",
-   "source": "upessc.up.gov.in",
-   "link": "https://upessc.up.gov.in/Notice/1a3a-9dad-47aa-e942-3da5.pdf"
   }
  ]
 }
