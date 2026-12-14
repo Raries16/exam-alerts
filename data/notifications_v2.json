@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-13T22:50:02+00:00",
+ "generated_at": "2026-12-14T10:44:41+00:00",
  "notifications": [
   {
    "id": "7dc7b4323fa0ebdc",
@@ -3042,6 +3042,16 @@
    "link": "https://upessc.up.gov.in/Notice/58a4-ee39-4750-9f09-cc44.pdf"
   },
   {
+   "id": "6710f88cb4ffba6e",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Information regarding the city of examination and admission certificate for the candidates of Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2025 (Paper-II)",
+   "heading": null,
+   "posted_date": "2026-11-18",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_18112026.pdf"
+  },
+  {
    "id": "5985df77e988baf9",
    "body": "RPSC",
    "section": "Other",
@@ -3050,6 +3060,16 @@
    "posted_date": "2026-11-18",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/PressNotes/D49CB5CA-E746-416C-8C20-6B4BFD44D3D2.pdf"
+  },
+  {
+   "id": "e7e03cf07b37ab4a",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
+   "heading": null,
+   "posted_date": "2026-11-17",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf"
   },
   {
    "id": "dbf5656c841d1bdd",
@@ -3070,6 +3090,16 @@
    "posted_date": "2026-11-17",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/39AEEF32-2A94-4AF7-BCD1-1F4B2EB5D1FE.pdf"
+  },
+  {
+   "id": "d0f285d8b996190d",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Important Notice - Rescheduling of PET/PST dates of some candidates of SSC Constable (GD) Examination, 2026, in case of clash with SI in DP and CAPFs Exam, 2026 (Paper-I) and SI in DP and CAPFs Exam, 2025 (Paper-II)",
+   "heading": null,
+   "posted_date": "2026-11-17",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/noticectgd_17112026.pdf"
   },
   {
    "id": "b133e79b599164b4",
@@ -3102,6 +3132,26 @@
    "link": "https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/1A5AEE48-A423-4A4E-A357-327F8E88916A.pdf"
   },
   {
+   "id": "46060f040118c8b4",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Advisory for Candidates regarding Aadhaar Data Updates and Biometric Authentication.",
+   "heading": null,
+   "posted_date": "2026-11-17",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/DFA_notice_17112026.pdf"
+  },
+  {
+   "id": "3119eb1458a4fec7",
+   "body": "SSC",
+   "section": "Answer Key",
+   "title": "Combined Higher Secondary (10+2) Level Examination, 2025 (Tier-II): Uploading of Final Answer Key(s) along with Candidates’ Response Sheet(s) and Marks of candidates",
+   "heading": "SSC Combined Higher Secondary Level Answer Key 2025",
+   "posted_date": "2026-11-17",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf"
+  },
+  {
    "id": "2c062891f3eee9d2",
    "body": "RPSC",
    "section": "Result",
@@ -3130,6 +3180,16 @@
    "posted_date": "2026-11-16",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/1260ACB959804E5BAF6E46A73EC33DEC.pdf"
+  },
+  {
+   "id": "25ae1f1b5e271874",
+   "body": "SSC",
+   "section": "Result",
+   "title": "Sub-Inspector in Delhi Police and CAPFs Examination, 2025: Corrigendum to PET/PST Result published on 29.10.2026",
+   "heading": "SSC Sub-Inspector Delhi Police CAPFs Result 2025",
+   "posted_date": "2026-11-16",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_16112026.pdf"
   },
   {
    "id": "f900303c63a13429",
@@ -3190,6 +3250,16 @@
    "posted_date": "2026-11-13",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/FFA19144D83E4A7287075F0237827C47.pdf"
+  },
+  {
+   "id": "8b9460aeff2611bb",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Information regarding the city of examination and admission certificate for the candidates of Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026 (Paper-I).",
+   "heading": null,
+   "posted_date": "2026-11-13",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/City%20live%20CPO%20Exam%20notice_13112026.pdf"
   },
   {
    "id": "21da498a0956b05a",
@@ -3283,6 +3353,16 @@
    "link": "https://nta.gov.in/cms/uploads/Notice_20261107190824_6427c564d6_9fd6ad6c84.pdf"
   },
   {
+   "id": "2fabe3b3f2b93315",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Identity Verification (IV) for the candidates shortlisted in FRTA of Combined Hindi Translators Examination, 2025 - reg.",
+   "heading": null,
+   "posted_date": "2026-11-07",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CHT%202025%20FRTA%20notice%2007112026.pdf"
+  },
+  {
    "id": "f4d2d3453b10b9d9",
    "body": "UPSSSC",
    "section": "Latest Job",
@@ -3302,6 +3382,16 @@
    "posted_date": "2026-11-06",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/PressNotes/0D5F478E-0167-4213-ADC2-769D4B4A367F.pdf"
+  },
+  {
+   "id": "b828df5fa1d170e5",
+   "body": "SSC",
+   "section": "Admit Card",
+   "title": "Information regarding city of examination and Admit Card for the candidates of CGEPT-01/27 and 02/27 batches",
+   "heading": "SSC city CGEPT-01 02 batches Admit Card 2026",
+   "posted_date": "2026-11-06",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Englishnotice_06112026.pdf"
   },
   {
    "id": "b4322f3056f40b0c",
@@ -3464,6 +3554,16 @@
    "link": "https://upessc.up.gov.in/Notice/fb6e-2112-4a1d-b1d7-22f8.pdf"
   },
   {
+   "id": "d29b61c403616786",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Combined Hindi Translators Examination, 2025 - Declaration of First Round of Tentative Allocation (FRTA)",
+   "heading": null,
+   "posted_date": "2026-11-05",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_05112026.pdf"
+  },
+  {
    "id": "aaadb1d4a5327589",
    "body": "RPSC",
    "section": "Other",
@@ -3524,16 +3624,24 @@
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/89A0BD240C2548D2BF9B518F580EE0E1.pdf"
   },
   {
-   "id": "74637bcfc9d499a5",
-   "body": "UPPSC",
-   "section": "Latest Job",
-   "title": "MISCELLANEOUS EXAMINATION (Advt. No. A-5/E-1/2026)",
-   "heading": "UPPSC MISCELLANEOUS Recruitment 2026",
+   "id": "47371411bbbad736",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Engagement of retired Central Government Officer as Consultant in Staff Selection Commission (HQ)",
+   "heading": null,
    "posted_date": "2026-11-04",
-   "source": "uppsc.up.nic.in",
-   "link": "https://uppsc.up.nic.in/OuterPages/View_Advertisement.aspx?ID=751&flag=E",
-   "applications_open": "2026-11-04",
-   "last_date": "2026-12-04"
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/circular_04112026.pdf"
+  },
+  {
+   "id": "308906a2cc26d37d",
+   "body": "SSC",
+   "section": "Answer Key",
+   "title": "Combined Graduate Level Examination, 2026 (Tier-I):Uploading of Candidate’s Response Sheet(s) along with Tentative Answer Keys and inviting challenges thereon",
+   "heading": null,
+   "posted_date": "2026-11-04",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf"
   },
   {
    "id": "1f1cc643d9de7032",
@@ -3627,6 +3735,16 @@
    "link": "https://upessc.up.gov.in/Notice/fe2c-ab11-433c-a33a-f11d.pdf"
   },
   {
+   "id": "1a771b29ab46430a",
+   "body": "SSC",
+   "section": "Answer Key",
+   "title": "Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026: Uploading of Final Answer Keys along with Question Papers cum Response Sheets and Marks of Computer Based Examination(CBE)",
+   "heading": null,
+   "posted_date": "2026-11-03",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_03112026.pdf"
+  },
+  {
    "id": "1936d648687c5754",
    "body": "UPESSC",
    "section": "Other",
@@ -3655,6 +3773,16 @@
    "posted_date": "2026-11-02",
    "source": "nta.gov.in",
    "link": "https://nta.gov.in/cms/uploads/Notice_20261102150155_3a4e904288_d0e2dbfd17.pdf"
+  },
+  {
+   "id": "114e18ccb0a4dad4",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Important Notice-Dates of CGEPT, 2027, Annual Skill Test, 2025 and SI in DP and CAPFs, Exam, 2025",
+   "heading": null,
+   "posted_date": "2026-11-02",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Exams_notice_02112026.pdf"
   },
   {
    "id": "4323ed3f4c8b2270",
@@ -3695,6 +3823,16 @@
    "posted_date": "2026-10-30",
    "source": "nta.gov.in",
    "link": "https://nta.gov.in/cms/uploads/Notice_20261030202143_07672af4ba_fb90cdd8da.pdf"
+  },
+  {
+   "id": "c01859dc89b8d97d",
+   "body": "SSC",
+   "section": "Result",
+   "title": "Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2025: Declaration of result of PET/PST to shortlist candidates for appearing in Paper-II.",
+   "heading": null,
+   "posted_date": "2026-10-29",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_29102026.pdf"
   },
   {
    "id": "90d4b048d3578957",
@@ -4117,6 +4255,16 @@
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/9DECD155F4D4498BB0FCE14CD246A372.pdf"
   },
   {
+   "id": "509ea5d325e50b6b",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Important Notice - Revised dates for Junior Engineer Examination, 2026 and Sub-Inspector in Delhi Police and Central Armed Police Forces Examination, 2026.",
+   "heading": null,
+   "posted_date": "2026-10-26",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20notice_revised_dated_26_10_2026.pdf"
+  },
+  {
    "id": "1d69738687d8c660",
    "body": "NTA",
    "section": "Other",
@@ -4347,6 +4495,16 @@
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/CA3B33586B0F4B98A14A887ED12B16DF.pdf"
   },
   {
+   "id": "71af6cde6ae90636",
+   "body": "SSC",
+   "section": "Latest Job",
+   "title": "Tentative Vacancy of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2025",
+   "heading": "SSC Grade C Stenographers Limited Departmental Recruitment 2025",
+   "posted_date": "2026-10-23",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/tentative_vacancies_24102026.pdf"
+  },
+  {
    "id": "7018be58edb58341",
    "body": "RPSC",
    "section": "Other",
@@ -4375,6 +4533,16 @@
    "posted_date": "2026-10-23",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/281CAAC0ACEF449CB80B005BEC4F3994.pdf"
+  },
+  {
+   "id": "59c54e7d8b43476f",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Information regarding the city of examination and Admission Certificate for the candidates of Junior Engineer Examination, 2026 (Computer Based Examination) Paper-I",
+   "heading": null,
+   "posted_date": "2026-10-23",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_2026_City_Live_Notice_23102026.pdf"
   },
   {
    "id": "595aa499d485cc3c",
@@ -4435,6 +4603,16 @@
    "posted_date": "2026-10-23",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/565B8917-C6E6-42D5-83A4-90FBE9C54A77.pdf"
+  },
+  {
+   "id": "09f72e7bd54991f0",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026– Information regarding status of categories of shortlisted candidates",
+   "heading": null,
+   "posted_date": "2026-10-23",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_23102026.pdf"
   },
   {
    "id": "0304015ed2d5a08c",
@@ -4687,6 +4865,16 @@
    "link": "https://upessc.up.gov.in/Notice/3903-d5fc-41cf-eb33-6d2d.pdf"
   },
   {
+   "id": "ed4105556672b678",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Constable (GD) in Central Armed Police Forces (CAPFs) and SSF, and Rifleman (GD) in Assam Rifles Examination, 2026– Shortlisting of candidates to appear in Physical Efficiency Test (PET)/Physical Standard Test (PST)",
+   "heading": null,
+   "posted_date": "2026-10-12",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_12102026.pdf"
+  },
+  {
    "id": "6b890396a2629442",
    "body": "UPESSC",
    "section": "Other",
@@ -4695,6 +4883,16 @@
    "posted_date": "2026-10-12",
    "source": "upessc.up.gov.in",
    "link": "https://upessc.up.gov.in/Notice/2d4f-d0f9-41e1-41ea-24d2.pdf"
+  },
+  {
+   "id": "dd87fb6a2927acca",
+   "body": "SSC",
+   "section": "Answer Key",
+   "title": "Phase-XIV/2026/Selection Posts Examination - Uploading of Candidate’s Response Sheet(s) along with Tentative Answer Keys and inviting challenges thereon",
+   "heading": "SSC Phase-XIV /Selection Posts Answer Key 2026",
+   "posted_date": "2026-10-09",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_rhq.pdf"
   },
   {
    "id": "9e2ee768c4c725e6",
@@ -4737,6 +4935,16 @@
    "link": "https://nta.gov.in/cms/uploads/Notice_20261008083141_ee971bc8fb.pdf"
   },
   {
+   "id": "df72fa1e0d73b3f8",
+   "body": "SSC",
+   "section": "Latest Job",
+   "title": "Tentative Vacancies of Junior Engineer Examination, 2026.",
+   "heading": "SSC Junior Engineer Recruitment 2026",
+   "posted_date": "2026-10-08",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Tentative_Vacancy_08102026.pdf"
+  },
+  {
    "id": "ec780e30004951d9",
    "body": "NTA",
    "section": "Latest Job",
@@ -4757,6 +4965,16 @@
    "link": "https://nta.gov.in/cms/uploads/Notice_20261007203421_551ea82252.pdf"
   },
   {
+   "id": "9c0f447c98a95f89",
+   "body": "SSC",
+   "section": "Result",
+   "title": "Combined Higher Secondary (10+2) Level Examination, 2025: Declaration of Final Result",
+   "heading": "SSC Combined Higher Secondary Level Result 2025",
+   "posted_date": "2026-10-07",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_final_chsl_2025_07102026.pdf"
+  },
+  {
    "id": "26f5f5a0537a315e",
    "body": "NTA",
    "section": "Other",
@@ -4765,6 +4983,36 @@
    "posted_date": "2026-10-07",
    "source": "nta.gov.in",
    "link": "https://nta.gov.in/cms/uploads/202610071046099438_44365b9063.pdf"
+  },
+  {
+   "id": "0e608313c7d12890",
+   "body": "SSC",
+   "section": "Result",
+   "title": "Stenographer Grade 'C' and 'D' Examination, 2025: Uploading Marks of CBE and Skill Test",
+   "heading": "SSC Stenographer Grade C D Result 2025",
+   "posted_date": "2026-10-07",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final_Marks_Writeup_07102026.pdf"
+  },
+  {
+   "id": "0b87fe74adc8e1fe",
+   "body": "SSC",
+   "section": "Result",
+   "title": "Multi Tasking (Non-Technical) Staff, and Havaldar (CBIC and CBN) Examination, 2025: Declaration of additional result of Computer Based Examination to shortlist candidates for PET/ PST for the post of Havaldar.",
+   "heading": "SSC Multi Tasking Staff Havaldar Result 2025",
+   "posted_date": "2026-10-07",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_07102026.pdf"
+  },
+  {
+   "id": "e1736e337657f618",
+   "body": "SSC",
+   "section": "Latest Job",
+   "title": "NOTIFICATION FOR RECRUITMENT OF ENROLLED PERSONS IN THE INDIAN COAST GUARD THROUGH COAST GUARD ENROLLED PERSONS TEST (CGEPT) –BATCHES 01/2027 and 02/2027",
+   "heading": null,
+   "posted_date": "2026-10-06",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/advertisement_06102026.pdf"
   },
   {
    "id": "16c75ad01f97b8c8",
@@ -4817,6 +5065,16 @@
    "link": "https://upessc.up.gov.in/Notice/d7ec-69f5-4c86-a6f3-20d9.pdf"
   },
   {
+   "id": "c233e85be3139964",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Cancellation Notice for the post of 'Junior Technical Officer', Post Code KK13526, advertised under Selection Posts Examination, Phase-XIV/2026",
+   "heading": null,
+   "posted_date": "2026-10-01",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_KK13526_01102026.pdf"
+  },
+  {
    "id": "be252c8c54fc79b3",
    "body": "UPESSC",
    "section": "Other",
@@ -4855,6 +5113,16 @@
    "posted_date": "2026-10-01",
    "source": "upessc.up.gov.in",
    "link": "https://upessc.up.gov.in/Notice/38a0-7509-43ab-6597-2717.pdf"
+  },
+  {
+   "id": "7268ac12d7e0bbcb",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Cancellation Notice for the post of 'Agriculture Assistant', Post Code KK11426, advertised under Selection Posts Examination, Phase-XIV/2026",
+   "heading": null,
+   "posted_date": "2026-10-01",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_KK11426_01102026.pdf"
   },
   {
    "id": "71fa6e9c30653fe6",
@@ -4917,6 +5185,16 @@
    "link": "https://upessc.up.gov.in/Notice/643b-64e2-49fe-59f0-8de9.pdf"
   },
   {
+   "id": "2e1bb873c16fb12a",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Important Notice - Schedule of Examinations",
+   "heading": null,
+   "posted_date": "2026-10-01",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf"
+  },
+  {
    "id": "7f8f32a508136bb7",
    "body": "UPESSC",
    "section": "Answer Key",
@@ -4947,6 +5225,16 @@
    "link": "https://upessc.up.gov.in/Notice/540d-6a88-4f92-1c95-9d36.pdf"
   },
   {
+   "id": "44064588fc068de7",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Important Notice- Grade 'C' Stenographers Limited Departmental Competitive Examination, 2025",
+   "heading": null,
+   "posted_date": "2026-09-25",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_25092026.pdf"
+  },
+  {
    "id": "12ae27a3db58c298",
    "body": "NTA",
    "section": "Other",
@@ -4955,6 +5243,16 @@
    "posted_date": "2026-09-25",
    "source": "nta.gov.in",
    "link": "https://nta.gov.in/cms/uploads/Notice_20260925215817_fe941e10a2.pdf"
+  },
+  {
+   "id": "f365bc77a859b149",
+   "body": "SSC",
+   "section": "Latest Job",
+   "title": "Tentative Vacancy of Combined Graduate Level Examination, 2026 as on 24.09.2026",
+   "heading": "SSC Combined Graduate Level as 24.09 Recruitment 2026",
+   "posted_date": "2026-09-24",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative_vacancy_CGLE2026_24092026.pdf"
   },
   {
    "id": "845222744f5eacb8",
@@ -4977,6 +5275,26 @@
    "link": "https://nta.gov.in/cms/uploads/Notice_20260924172919_9613daa908.pdf"
   },
   {
+   "id": "fbd6374c6758e0ba",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Stenographer Grade C and D Examination 2026, Addendum: Mandatory use of Mangal Font in Hindi Typing/Skill Test for Stenographer Grade ‘C’ and ‘D’ Examination-2026",
+   "heading": null,
+   "posted_date": "2026-09-23",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/addendum_23092026.pdf"
+  },
+  {
+   "id": "d1b5fdd30046a58a",
+   "body": "SSC",
+   "section": "Answer Key",
+   "title": "Stenographer Grade C and D Examination 2026 : Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) and inviting challenges thereon",
+   "heading": "SSC Stenographer Grade C D Answer Key 2026",
+   "posted_date": "2026-09-23",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Approved_WriteUp_23092026.pdf"
+  },
+  {
    "id": "716b90917e50d31b",
    "body": "UPSSSC",
    "section": "Other",
@@ -4995,6 +5313,26 @@
    "posted_date": "2026-09-21",
    "source": "upessc.up.gov.in",
    "link": "https://upessc.up.gov.in/Notice/6780-f80d-4c27-e9a2-9fa2.pdf"
+  },
+  {
+   "id": "fcf8adc47e146083",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Information regarding the city of examination and Admission Certificate for the candidates of Combined Graduate level Examination, 2026 (Tier-I)",
+   "heading": null,
+   "posted_date": "2026-09-21",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/cgle_2026_city_live_21092026.pdf"
+  },
+  {
+   "id": "df7df6d9205e239e",
+   "body": "SSC",
+   "section": "Answer Key",
+   "title": "Combined Hindi Translators Examination, 2026: Uploading of Tentative Answer Key(s) along with Candidates’ Response Sheet(s)",
+   "heading": "SSC Combined Hindi Translators Answer Key 2026",
+   "posted_date": "2026-09-21",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_21092026.pdf"
   },
   {
    "id": "6073c1b250015178",
@@ -5127,6 +5465,26 @@
    "link": "https://nta.gov.in/cms/uploads/Notice_20260917165604_6a7a0cf3ac.pdf"
   },
   {
+   "id": "24b00bcf0910adda",
+   "body": "SSC",
+   "section": "Answer Key",
+   "title": "Grade 'C' Stenographers Limited Departmental Competitive Examination, 2025 : Uploading of Final Answer Key and Final Marks",
+   "heading": "SSC Grade C Stenographers Limited Departmental Answer Key 2025",
+   "posted_date": "2026-09-17",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_finalanswerkey_17092026.pdf"
+  },
+  {
+   "id": "215fb8fae078220d",
+   "body": "SSC",
+   "section": "Other",
+   "title": "Important Notice - Junior Engineer Examination, 2026",
+   "heading": null,
+   "posted_date": "2026-09-17",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/English_JE_17092026.pdf"
+  },
+  {
    "id": "051bf0f6c0229dcc",
    "body": "NTA",
    "section": "Result",
@@ -5135,6 +5493,16 @@
    "posted_date": "2026-09-17",
    "source": "nta.gov.in",
    "link": "https://nta.gov.in/cms/uploads/Notice_20260917235839_27f7784ab4.pdf"
+  },
+  {
+   "id": "eff23a299823a479",
+   "body": "SSC",
+   "section": "Latest Job",
+   "title": "Recruitment of Scientific Assistant in IMD through Junior Engineer Examination, 2026",
+   "heading": null,
+   "posted_date": "2026-09-16",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_16092026.pdf"
   },
   {
    "id": "e1f1e57b38dbc016",
