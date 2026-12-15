@@ -1,7 +1,23 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-14T10:44:41+00:00",
+ "generated_at": "2026-12-15T08:39:08+00:00",
  "notifications": [
+  {
+   "id": "2b19ecdeedaea0d9",
+   "category": "SSC",
+   "title": "Combined Hindi Translators Examination, 2025: Declaration of Final Result",
+   "posted_date": "2026-12-14",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final%20Result_Write-Up_CHTE_2025_14122026.pdf"
+  },
+  {
+   "id": "0c7aa1df04f9ae30",
+   "category": "SSC",
+   "title": "Updated Final Vacancy for Multi-Tasking(Non-Technical) and Havaldar (CBIC &amp; CBN) Examination 2025 (As on 14.12.2026)",
+   "posted_date": "2026-12-14",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/MTS_2026_updated%20final%20vacancy%20as%20on%2014.12.2026.pdf"
+  },
   {
    "id": "63d2bd8d27da0c1c",
    "category": "SSC",
