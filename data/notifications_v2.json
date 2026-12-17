@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-17T09:55:44+00:00",
+ "generated_at": "2026-12-17T16:32:13+00:00",
  "notifications": [
   {
    "id": "98da4b20877c133e",
@@ -230,6 +230,18 @@
    "posted_date": "2026-12-12",
    "source": "rssb.rajasthan.gov.in",
    "link": "https://rssb.rajasthan.gov.in/"
+  },
+  {
+   "id": "86732b8ef77b2169",
+   "body": "CRNSSBL",
+   "section": "Latest Job",
+   "title": "CRNSSBL – Recruitment of Junior Officers (Clerical Grade)",
+   "heading": "CRNSSBL Junior Officers Recruitment 2026",
+   "posted_date": "2026-12-12",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/crnssbloct26/",
+   "applications_open": "2026-12-12",
+   "last_date": "2026-12-31"
   },
   {
    "id": "733c8dd2209439d8",
@@ -682,6 +694,18 @@
    "posted_date": "2026-12-09",
    "source": "nta.gov.in",
    "link": "https://nta.gov.in/cms/uploads/Public_Notice_Extension_of_Last_Date_for_Empanelment_of_Observers_and_Examination_Centres_for_n_TA_Examination_a65aab0fa6.pdf"
+  },
+  {
+   "id": "79ec0a63ef06426e",
+   "body": "NSEL",
+   "section": "Latest Job",
+   "title": "NSEL – Direct Recruitment of Various Posts",
+   "heading": "NSEL Direct Various Posts Recruitment 2026",
+   "posted_date": "2026-12-09",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/nseclnove26/",
+   "applications_open": "2026-12-09",
+   "last_date": "2027-01-08"
   },
   {
    "id": "6dce52291e0d8740",
@@ -1991,18 +2015,6 @@
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/F8FE4A4104F24C38913580C0EE76319C.pdf"
   },
   {
-   "id": "8225e4892c1fc36e",
-   "body": "PSB",
-   "section": "Latest Job",
-   "title": "PSB – Lateral Recruitment of Specialist Officers",
-   "heading": "PSB Lateral Specialist Officers Recruitment 2026",
-   "posted_date": "2026-12-01",
-   "source": "ibps.in",
-   "link": "https://ibpsreg.ibps.in/psbltoct26/",
-   "applications_open": "2026-12-01",
-   "last_date": "2026-12-15"
-  },
-  {
    "id": "73464d8a074ecdb7",
    "body": "RPSC",
    "section": "Result",
@@ -2505,6 +2517,18 @@
    "link": "https://rpsc.rajasthan.gov.in/Static/PressNotes/F1FF3A0D-0764-4942-9335-97D1010E0763.pdf"
   },
   {
+   "id": "0ce1b9f7f55d8e9a",
+   "body": "IEB",
+   "section": "Latest Job",
+   "title": "IEB – Direct Recruitment Drive for Management Trainees and Managers",
+   "heading": "IEB Direct Drive Management Trainees Managers Recruitment 2026",
+   "posted_date": "2026-11-27",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/iebmtmnov26/",
+   "applications_open": "2026-11-27",
+   "last_date": "2026-12-20"
+  },
+  {
    "id": "fc86ab93a90bddce",
    "body": "RPSC",
    "section": "Result",
@@ -2523,18 +2547,6 @@
    "posted_date": "2026-11-26",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/PressNotes/DD982A6C-2647-4194-8657-F4426CB86367.pdf"
-  },
-  {
-   "id": "e1f8833f6df838d0",
-   "body": "BMC",
-   "section": "Latest Job",
-   "title": "BMC – Promotion for the post of Senior Inspector (Licence) Qualified",
-   "heading": "BMC Promotion Senior Inspector Qualified Recruitment 2026",
-   "posted_date": "2026-11-26",
-   "source": "ibps.in",
-   "link": "https://ibpsreg.ibps.in/bmcsioct26/",
-   "applications_open": "2026-11-26",
-   "last_date": "2026-12-16"
   },
   {
    "id": "dec17481421a63d3",
@@ -3187,6 +3199,18 @@
    "posted_date": "2026-11-13",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/FFA19144D83E4A7287075F0237827C47.pdf"
+  },
+  {
+   "id": "75d3aa622f4c83ed",
+   "body": "MANIT",
+   "section": "Latest Job",
+   "title": "MANIT – Recruitment of various Group ‘B’ & ‘C’ Non-Teaching Positions",
+   "heading": "MANIT various Group B & C Non-Teaching Positions Recruitment 2026",
+   "posted_date": "2026-11-13",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/manitboct26/",
+   "applications_open": "2026-11-13",
+   "last_date": "2026-12-18"
   },
   {
    "id": "21da498a0956b05a",

@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-17T09:55:44+00:00",
+ "generated_at": "2026-12-17T16:32:13+00:00",
  "notifications": [
   {
    "id": "98da4b20877c133e",
@@ -59,12 +59,32 @@
    "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/MTS_2026_updated%20final%20vacancy%20as%20on%2014.12.2026.pdf"
   },
   {
+   "id": "86732b8ef77b2169",
+   "category": "IBPS",
+   "title": "CRNSSBL – Recruitment of Junior Officers (Clerical Grade)",
+   "posted_date": "2026-12-12",
+   "applications_open": "2026-12-12",
+   "last_date": "2026-12-31",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/crnssbloct26/"
+  },
+  {
    "id": "63d2bd8d27da0c1c",
    "category": "SSC",
    "title": "Junior Engineer Examination, 2026: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) of Paper-I (Telecommunication)",
    "posted_date": "2026-12-09",
    "source": "ssc.gov.in",
    "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer%20key_09122026.pdf"
+  },
+  {
+   "id": "79ec0a63ef06426e",
+   "category": "IBPS",
+   "title": "NSEL – Direct Recruitment of Various Posts",
+   "posted_date": "2026-12-09",
+   "applications_open": "2026-12-09",
+   "last_date": "2027-01-08",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/nseclnove26/"
   },
   {
    "id": "c6ebf632e0a796f2",
@@ -179,7 +199,7 @@
    "title": "IEB – Direct Recruitment Drive for Management Trainees and Managers",
    "posted_date": "2026-11-27",
    "applications_open": "2026-11-27",
-   "last_date": "2026-12-11",
+   "last_date": "2026-12-20",
    "source": "ibps.in",
    "link": "https://ibpsreg.ibps.in/iebmtmnov26/"
   },
@@ -291,7 +311,7 @@
    "title": "MANIT – Recruitment of various Group ‘B’ & ‘C’ Non-Teaching Positions",
    "posted_date": "2026-11-13",
    "applications_open": "2026-11-13",
-   "last_date": "2026-12-10",
+   "last_date": "2026-12-18",
    "source": "ibps.in",
    "link": "https://ibpsreg.ibps.in/manitboct26/"
   },
