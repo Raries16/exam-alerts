@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-17T16:32:13+00:00",
+ "generated_at": "2026-12-17T21:11:52+00:00",
  "notifications": [
   {
    "id": "98da4b20877c133e",
@@ -211,17 +211,6 @@
    "first_seen": true
   },
   {
-   "id": "a4e72a169291743f",
-   "body": "UPPSC",
-   "section": "Latest Job",
-   "title": "LIST OF PROVISIONALLY SELECTED CANDIDATES IN ADVT. NO. A-5/E-1/2025, ASSISTANT TEACHER TRAINED GRADUATE (M./F.) EXAM 2025, SUBJECT-URDU",
-   "heading": "UPPSC PROVISIONALLY SELECTED CANDIDATES Recruitment 2025",
-   "posted_date": "2026-12-12",
-   "source": "uppsc.up.nic.in",
-   "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagn3Lnqaz4gdq5GDnL3/PIOE",
-   "first_seen": true
-  },
-  {
    "id": "956b757709d83f26",
    "body": "RSSB",
    "section": "Other",
@@ -266,17 +255,6 @@
    "first_seen": true
   },
   {
-   "id": "6ef31db0224a8a52",
-   "body": "UPPSC",
-   "section": "Latest Job",
-   "title": "NOTICE REGARDING ADVT. NO. D-2/E-1/2024, ASSISTANT ARCHITECT, S-06/01 (PUBLIC WORKS DEPARTMENT UTTAR PRADESH)(SCREENING) EXAM-2024",
-   "heading": null,
-   "posted_date": "2026-12-12",
-   "source": "uppsc.up.nic.in",
-   "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagktt06NhTTxwivFUuvsdMCE",
-   "first_seen": true
-  },
-  {
    "id": "6869d0db1a29af21",
    "body": "UPPSC",
    "section": "Latest Job",
@@ -307,17 +285,6 @@
    "posted_date": "2026-12-12",
    "source": "uppsc.up.nic.in",
    "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnQ0/TjMEfCjKKsih8bLTaq",
-   "first_seen": true
-  },
-  {
-   "id": "46993c75fc2bac33",
-   "body": "UPPSC",
-   "section": "Admit Card",
-   "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-2/E-1/2024,ASSISTANT ARCHITECT (PUBLIC WORKS DEPARTMENT)(SCREENING) EXAM- 2024",
-   "heading": "UPPSC DISTRICT INFORMATION SLIP Admit Card 2024",
-   "posted_date": "2026-12-12",
-   "source": "uppsc.up.nic.in",
-   "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rp+wwdWl3whS",
    "first_seen": true
   },
   {
@@ -5024,46 +4991,6 @@
    "posted_date": "2026-09-21",
    "source": "nta.gov.in",
    "link": "https://nta.gov.in/cms/uploads/Notice_20260921194816_81fb74a0ba.pdf"
-  },
-  {
-   "id": "de01c88b924adb90",
-   "body": "UPESSC",
-   "section": "Other",
-   "title": "वि० सं० 03/2013 संस्था प्रधान के अंतगर्त विज्ञापित मण्डलवार संस्था आवंटन – विज्ञप्ति",
-   "heading": null,
-   "posted_date": "2026-09-18",
-   "source": "upessc.up.gov.in",
-   "link": "https://upessc.up.gov.in/Notice/3ce6-3ccf-4829-0ac4-fe18.pdf"
-  },
-  {
-   "id": "d420365b05f6945c",
-   "body": "NTA",
-   "section": "Result",
-   "title": "Declaration of Results NTA Scores of All India Ayush Post Graduate Entrance Test (AIAPGET) –2026 – reg.",
-   "heading": "NTA reg Result 2026",
-   "posted_date": "2026-09-18",
-   "source": "nta.gov.in",
-   "link": "https://nta.gov.in/cms/uploads/Notice_20260918193820_e4bc013fdc.pdf"
-  },
-  {
-   "id": "71ef9857f4b8c804",
-   "body": "NTA",
-   "section": "Answer Key",
-   "title": "Display of Final Answer Keys of All India Ayush Post Graduate",
-   "heading": "NTA Display All India Ayush Post Graduate Answer Key 2026",
-   "posted_date": "2026-09-18",
-   "source": "nta.gov.in",
-   "link": "https://nta.gov.in/cms/uploads/Notice_20260918174205_beed4bba13.pdf"
-  },
-  {
-   "id": "64bbc78ca3deb8de",
-   "body": "NTA",
-   "section": "Result",
-   "title": "Declaration of results of UGC-NET June 2026 Exam conducted on 09th and 10th September 2026 for English, Commerce and Sociology-reg.",
-   "heading": null,
-   "posted_date": "2026-09-18",
-   "source": "nta.gov.in",
-   "link": "https://nta.gov.in/cms/uploads/Notice_20260918000302_eb4b0224c3.pdf"
   }
  ]
 }
