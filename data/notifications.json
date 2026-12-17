@@ -1,11 +1,19 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-16T15:57:37+00:00",
+ "generated_at": "2026-12-17T09:55:44+00:00",
  "notifications": [
+  {
+   "id": "98da4b20877c133e",
+   "category": "SSC",
+   "title": "Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) of Computer Based Examination of Coast Guard Enrolled Persons Test (CGEPT) 01/27 and 02/27 batch",
+   "posted_date": "2026-12-17",
+   "source": "ssc.gov.in",
+   "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_english_17122026.pdf"
+  },
   {
    "id": "d0e7e7f9f3a664ab",
    "category": "SSC",
-   "title": "Senior Secretariat Assistant/ Upper Division Clerk Grade Limited Departmental Examination, 2025 [Central Secretariat Clerical Service (CSCS) Cadre of Department of Personnel &amp; Training]: Declaration of result of Paper-I of Part I (CBE) for evaluation of Paper-II (Written Examination)",
+   "title": "Senior Secretariat Assistant/ Upper Division Clerk Grade Limited Departmental Competitive Examination, 2025 [Central Secretariat Clerical Service (CSCS) Cadre of Department of Personnel and Training]: Declaration of result of Part I (CBE) for evaluation of APARs.",
    "posted_date": "2026-12-16",
    "source": "ssc.gov.in",
    "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SSA%20DoPT%20LDCE%202025%20CBE%20Writeup.pdf"
