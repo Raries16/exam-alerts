@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-19T03:21:16+00:00",
+ "generated_at": "2026-12-19T14:08:21+00:00",
  "notifications": [
   {
    "id": "f667b1c86529f078",
@@ -93,6 +93,16 @@
    "link": "https://rpsc.rajasthan.gov.in/Static/PressNotes/BF57A52B-1D70-4FDF-B20B-4999CBFBDBB7.pdf"
   },
   {
+   "id": "570e1e0cc9f9bd04",
+   "body": "NTA",
+   "section": "Other",
+   "title": "Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg.",
+   "heading": null,
+   "posted_date": "2026-12-18",
+   "source": "nta.gov.in",
+   "link": "https://nta.gov.in/cms/uploads/Public_Notice_for_Schedule_of_UGC_NET_December_2026_Examination_to_be_held_on_21_December_2026_V2_cdc52c4a35.pdf"
+  },
+  {
    "id": "4e7c4d348ee382e0",
    "body": "RPSC",
    "section": "Result",
@@ -121,16 +131,6 @@
    "posted_date": "2026-12-18",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/PressNotes/2E2BBB1F-7B70-4A25-A28C-58E5B2D10F47.pdf"
-  },
-  {
-   "id": "1d1c15913931b772",
-   "body": "NTA",
-   "section": "Other",
-   "title": "Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg.",
-   "heading": null,
-   "posted_date": "2026-12-18",
-   "source": "nta.gov.in",
-   "link": "https://nta.gov.in/cms/uploads/Public_Notice_for_Schedule_of_UGC_NET_December_2026_Examination_to_be_held_on_21_December_2026_679cafba72.pdf"
   },
   {
    "id": "e1c464c557bfde08",
