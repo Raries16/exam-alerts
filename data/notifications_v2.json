@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-20T06:11:13+00:00",
+ "generated_at": "2026-12-20T13:17:01+00:00",
  "notifications": [
   {
    "id": "ecfc3b761fb6beb7",
@@ -11,6 +11,26 @@
    "posted_date": "2026-12-20",
    "source": "rssb.rajasthan.gov.in",
    "link": "https://rssb.rajasthan.gov.in/storage/news_item/1797743240.pdf"
+  },
+  {
+   "id": "d3ab84f1bde02683",
+   "body": "NTA",
+   "section": "Other",
+   "title": "Extension of last date for submission of Online Applications for Common Management Admission Test (CMAT)-2027-reg.",
+   "heading": null,
+   "posted_date": "2026-12-20",
+   "source": "nta.gov.in",
+   "link": "https://nta.gov.in/cms/uploads/Extension_of_last_date_for_submission_of_Online_Applications_for_Common_Management_Admission_Test_CMAT_2027_reg_1a24e3a6b3.pdf"
+  },
+  {
+   "id": "52401a3d5752e46a",
+   "body": "NTA",
+   "section": "Other",
+   "title": "Advance Intimation of Examination City allotted to the applicants of the SHRESHTA (NETS)-2027-Reg.",
+   "heading": null,
+   "posted_date": "2026-12-20",
+   "source": "nta.gov.in",
+   "link": "https://nta.gov.in/cms/uploads/Advance_Intimation_of_Examination_City_allotted_to_the_applicants_of_the_SHRESHTA_NETS_2027_Reg_7bb77ae485.pdf"
   },
   {
    "id": "8a627ab9f19231c8",
