@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-17T16:32:13+00:00",
+ "generated_at": "2026-12-23T09:56:07+00:00",
  "notifications": [
   {
    "id": "98da4b20877c133e",
@@ -67,6 +67,16 @@
    "last_date": "2026-12-31",
    "source": "ibps.in",
    "link": "https://ibpsreg.ibps.in/crnssbloct26/"
+  },
+  {
+   "id": "a6d5a1adad234662",
+   "category": "IBPS",
+   "title": "RCF – Recruitment of Operator (Chemical) Trainee",
+   "posted_date": "2026-12-12",
+   "applications_open": "2026-12-12",
+   "last_date": "2026-12-31",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/rcflocedec26/"
   },
   {
    "id": "63d2bd8d27da0c1c",
@@ -173,7 +183,7 @@
    "title": "SBI – Recruitment of SCO (Rajbhasha Adhikari (JMGS-I))",
    "posted_date": "2026-11-30",
    "applications_open": "2026-11-30",
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-30",
    "source": "ibps.in",
    "link": "https://ibpsreg.ibps.in/sbirajmoct26/"
   },

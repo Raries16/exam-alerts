@@ -1,7 +1,17 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-22T15:51:40+00:00",
+ "generated_at": "2026-12-23T09:56:07+00:00",
  "notifications": [
+  {
+   "id": "ccb5e3fb1e5d2dc6",
+   "body": "BPSC",
+   "section": "Other",
+   "title": "Important Notice: Integrated 72nd Combined (Preliminary) Competitive Examination.",
+   "heading": null,
+   "posted_date": "2026-12-22",
+   "source": "bpsc.bihar.gov.in",
+   "link": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Integrated-72nd-Pre-CCE-Exam_BPSC-20261222-3umnvi.pdf"
+  },
   {
    "id": "012bdac65aa0bb99",
    "body": "NTA",
@@ -787,6 +797,18 @@
    "first_seen": true
   },
   {
+   "id": "a6d5a1adad234662",
+   "body": "RCF",
+   "section": "Latest Job",
+   "title": "RCF – Recruitment of Operator (Chemical) Trainee",
+   "heading": "RCF Operator Trainee Recruitment 2026",
+   "posted_date": "2026-12-12",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/rcflocedec26/",
+   "applications_open": "2026-12-12",
+   "last_date": "2026-12-31"
+  },
+  {
    "id": "956b757709d83f26",
    "body": "RSSB",
    "section": "Other",
@@ -795,18 +817,6 @@
    "posted_date": "2026-12-12",
    "source": "rssb.rajasthan.gov.in",
    "link": "https://rssb.rajasthan.gov.in/"
-  },
-  {
-   "id": "86732b8ef77b2169",
-   "body": "CRNSSBL",
-   "section": "Latest Job",
-   "title": "CRNSSBL – Recruitment of Junior Officers (Clerical Grade)",
-   "heading": "CRNSSBL Junior Officers Recruitment 2026",
-   "posted_date": "2026-12-12",
-   "source": "ibps.in",
-   "link": "https://ibpsreg.ibps.in/crnssbloct26/",
-   "applications_open": "2026-12-12",
-   "last_date": "2026-12-31"
   },
   {
    "id": "733c8dd2209439d8",
@@ -2669,6 +2679,18 @@
    "posted_date": "2026-11-30",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/42626D03B09A43EBBC97C4CB4283ECB7.pdf"
+  },
+  {
+   "id": "72d31ed584b01dbf",
+   "body": "SBI",
+   "section": "Latest Job",
+   "title": "SBI – Recruitment of SCO (Rajbhasha Adhikari (JMGS-I))",
+   "heading": "SBI Recruitment 2026",
+   "posted_date": "2026-11-30",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "applications_open": "2026-11-30",
+   "last_date": "2026-12-30"
   },
   {
    "id": "6ba2498b80e0bff7",
