@@ -1,16 +1,16 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-25T10:27:48+00:00",
+ "generated_at": "2026-12-25T17:43:38+00:00",
  "notifications": [
   {
-   "id": "09d136df8c487e18",
+   "id": "9697f38b63c83a57",
    "body": "UPPSC",
    "section": "Other",
-   "title": "GENERAL NOTICE",
+   "title": "General Notice - Corrigendum",
    "heading": null,
    "posted_date": "2026-12-25",
    "source": "uppsc.up.nic.in",
-   "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZfY/PVPnkJy",
+   "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdU1rAfXJ9TC9",
    "first_seen": true
   },
   {
@@ -23,6 +23,16 @@
    "source": "uppsc.up.nic.in",
    "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXvQeR/EqPVi",
    "first_seen": true
+  },
+  {
+   "id": "926efccf30dec7dc",
+   "body": "NTA",
+   "section": "Other",
+   "title": "Introduction of \"My NTA Profile\" – One Registration for Every NTA Examination-reg.",
+   "heading": null,
+   "posted_date": "2026-12-24",
+   "source": "nta.gov.in",
+   "link": "https://nta.gov.in/cms/uploads/Notice_My_NTA_Profile_04250c9ceb.pdf"
   },
   {
    "id": "7b3e185661f65631",
@@ -47,16 +57,6 @@
    "link": "https://ibpsreg.ibps.in/rcffodec26/",
    "applications_open": "2026-12-24",
    "last_date": "2027-01-09"
-  },
-  {
-   "id": "54a91b785b8bcd52",
-   "body": "NTA",
-   "section": "Other",
-   "title": "Introduction of \"My NTA Profile\" – One Registration for Every NTA Examination-reg.",
-   "heading": null,
-   "posted_date": "2026-12-24",
-   "source": "nta.gov.in",
-   "link": "https://nta.gov.in/cms/uploads/Public_Notice_My_NTA_Profile_V3_404f9a04df.pdf"
   },
   {
    "id": "44328dd0b65375cf",
