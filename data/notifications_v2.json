@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-25T17:43:38+00:00",
+ "generated_at": "2026-12-25T22:52:07+00:00",
  "notifications": [
   {
    "id": "9697f38b63c83a57",
@@ -2082,18 +2082,6 @@
    "source": "ibps.in",
    "link": "https://ibpsreg.ibps.in/dpaaaesep26/",
    "applications_open": "2026-12-05"
-  },
-  {
-   "id": "9420ba6dbea70cc3",
-   "body": "IPPB",
-   "section": "Latest Job",
-   "title": "IPPB – Recruitment of Cyber Security Experts",
-   "heading": "IPPB Cyber Security Experts Recruitment 2026",
-   "posted_date": "2026-12-05",
-   "source": "ibps.in",
-   "link": "https://ibpsreg.ibps.in/ippbcsenov26/",
-   "applications_open": "2026-12-05",
-   "last_date": "2026-12-25"
   },
   {
    "id": "939c3818ffd6f5d6",
@@ -4998,16 +4986,6 @@
    "posted_date": "2026-10-01",
    "source": "upessc.up.gov.in",
    "link": "https://upessc.up.gov.in/Notice/643b-64e2-49fe-59f0-8de9.pdf"
-  },
-  {
-   "id": "7f8f32a508136bb7",
-   "body": "UPESSC",
-   "section": "Answer Key",
-   "title": "वि० सं० 02/2026, प्राचार्य अनन्तिम (Provisional) – उत्तर कुंजी विज्ञप्ति",
-   "heading": null,
-   "posted_date": "2026-09-26",
-   "source": "upessc.up.gov.in",
-   "link": "https://upessc.up.gov.in/Notice/6d11-84f1-45db-c3a5-6f3c.pdf"
   }
  ]
 }
