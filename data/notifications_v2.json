@@ -1,7 +1,18 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-24T22:51:21+00:00",
+ "generated_at": "2026-12-25T10:27:48+00:00",
  "notifications": [
+  {
+   "id": "09d136df8c487e18",
+   "body": "UPPSC",
+   "section": "Other",
+   "title": "GENERAL NOTICE",
+   "heading": null,
+   "posted_date": "2026-12-25",
+   "source": "uppsc.up.nic.in",
+   "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZfY/PVPnkJy",
+   "first_seen": true
+  },
   {
    "id": "e8d309b07bc6dd1c",
    "body": "UPPSC",
