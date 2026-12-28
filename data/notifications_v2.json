@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-28T15:50:44+00:00",
+ "generated_at": "2026-12-28T17:46:15+00:00",
  "notifications": [
   {
    "id": "c41e55afc110d18f",
@@ -33,6 +33,16 @@
    "link": "https://upsssc.gov.in/ViewPdf.aspx?OTdWNDySAIEM1Pa15RG8IUmsRRlSXK1TTkfNH9YuHeE="
   },
   {
+   "id": "75fa0e6d376b4fa7",
+   "body": "NTA",
+   "section": "Admit Card",
+   "title": "Release of Admit Cards for Common Entrance Examination for Army Cadet College ACC (10+2) / ACC(Graduate) – January 2027- Reg.",
+   "heading": "NTA January - Reg Admit Card 2027",
+   "posted_date": "2026-12-28",
+   "source": "nta.gov.in",
+   "link": "https://nta.gov.in/cms/uploads/doc03216320261228230529_2136d0ad35.pdf"
+  },
+  {
    "id": "583fcedb7d967ce9",
    "body": "RPSC",
    "section": "Result",
@@ -51,6 +61,16 @@
    "posted_date": "2026-12-28",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/PressNotes/5298DCEC-B42D-4C46-9262-FAF93E599B86.pdf"
+  },
+  {
+   "id": "3a1c3b4a801585df",
+   "body": "NTA",
+   "section": "Other",
+   "title": "Correction in the particulars of online Application Form of Common Management Admission Test (CMAT) - 2027-reg.",
+   "heading": null,
+   "posted_date": "2026-12-28",
+   "source": "nta.gov.in",
+   "link": "https://nta.gov.in/cms/uploads/Public_Notice_for_correction_in_particulars_of_CMAT_2026_27dbba0e2c.pdf"
   },
   {
    "id": "24091fc96974570a",
