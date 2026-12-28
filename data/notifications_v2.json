@@ -1,7 +1,57 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-27T19:45:04+00:00",
+ "generated_at": "2026-12-28T10:53:02+00:00",
  "notifications": [
+  {
+   "id": "c41e55afc110d18f",
+   "body": "RPSC",
+   "section": "Other",
+   "title": "Question Paper for Asst. Prosecution Officer (Mains) Exam, 2026 (Paper - I)",
+   "heading": null,
+   "posted_date": "2026-12-28",
+   "source": "rpsc.rajasthan.gov.in",
+   "link": "https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/E990D86B-BB69-448A-A5F4-6925C54E1BE2.pdf"
+  },
+  {
+   "id": "7ed940d3a319d075",
+   "body": "RPSC",
+   "section": "Other",
+   "title": "Question Paper for Asst. Prosecution Officer (Mains) Exam, 2026 (Paper - II)",
+   "heading": null,
+   "posted_date": "2026-12-28",
+   "source": "rpsc.rajasthan.gov.in",
+   "link": "https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/1E48B0B5-6C92-4698-86DF-6A6EC2BE63E1.pdf"
+  },
+  {
+   "id": "24091fc96974570a",
+   "body": "RPSC",
+   "section": "Other",
+   "title": "Interview Letter for the post of Sub Inspector/Platoon Commander Exam, 2025 (Adv. No. 05/2025-26 Date 17-07-2025) (Till Phase-V)",
+   "heading": null,
+   "posted_date": "2026-12-28",
+   "source": "rpsc.rajasthan.gov.in",
+   "link": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=EL&LinkType=I"
+  },
+  {
+   "id": "86091855ea0f5db5",
+   "body": "UPESSC",
+   "section": "Admit Card",
+   "title": "विज्ञापन संख्या-08/2026 प्रधानाचार्य एवं 09/2026 प्रधानाध्यापक की लिखित परीक्षा दिनांक 06 जनवरी के संबंध में – सिटी स्लिप (City Slip) की विज्ञप्ति",
+   "heading": null,
+   "posted_date": "2026-12-27",
+   "source": "upessc.up.gov.in",
+   "link": "https://upessc.up.gov.in/Notice/c2f3-0813-4a3b-23d3-e70c.pdf"
+  },
+  {
+   "id": "699761fede8002b9",
+   "body": "UPESSC",
+   "section": "Other",
+   "title": "विo संo 01/2021 TGT (प्रशिक्षित स्नातक) कला, सामाजिक विज्ञान, गृह विज्ञान में मा० उच्च न्यायालय में योजित याचिका संख्या-16159/2021 एवं विशेष अपील सं 467/2026 में पारित आदेश के अनुपालन में सम्बन्धित याचीगणों का औपबंधिक रूप से अपने विषय से सम्बन्धित – अर्हता / अभिलेख सत्यापन दिनांक 02 जनवरी की कार्यवाही पूर्ण किये जाने संबंधित विज्ञप्ति",
+   "heading": null,
+   "posted_date": "2026-12-27",
+   "source": "upessc.up.gov.in",
+   "link": "https://upessc.up.gov.in/Notice/d54c-1942-4a2e-5dff-5d9e.pdf"
+  },
   {
    "id": "574e394dfc390aba",
    "body": "NTA",
@@ -23,6 +73,26 @@
    "link": "https://nta.gov.in/cms/uploads/Display_of_provisional_answer_key_s_and_question_paper_with_recorded_responses_for_inviting_challenges_to_the_provisional_answer_key_s_of_UGC_NET_December_2026_Exam_27_12_2026_1_7c65286d4c.pdf"
   },
   {
+   "id": "3340711ca0731b8a",
+   "body": "UPESSC",
+   "section": "Result",
+   "title": "विo संo 01/2021 TGT (प्रशिक्षित स्नातक) कला, सामाजिक विज्ञान, गृह विज्ञान में मा० उच्च न्यायालय में योजित याचिका संख्या-16159/2021 एवं विशेष अपील सं 467/2026 में पारित आदेश के अनुपालन में सम्बन्धित याचीगणों का – औपबंधिक रुप से विषयवार श्रेणीवार चयन परिणाम एवं विज्ञप्ति",
+   "heading": null,
+   "posted_date": "2026-12-26",
+   "source": "upessc.up.gov.in",
+   "link": "https://upessc.up.gov.in/Notice/ca34-40ff-4002-3257-3708.pdf"
+  },
+  {
+   "id": "e28fa9790d82ba39",
+   "body": "UPESSC",
+   "section": "Answer Key",
+   "title": "विo संo 07/2026 TGT (प्रशिक्षित स्नातक) की उत्तर कुंजी (Answer Key) एवं प्रश्न आपत्ति (Qs. Objection) से संबंधित – विज्ञप्ति",
+   "heading": null,
+   "posted_date": "2026-12-25",
+   "source": "upessc.up.gov.in",
+   "link": "https://upessc.up.gov.in/Notice/637e-c292-4689-79b9-f811.pdf"
+  },
+  {
    "id": "9697f38b63c83a57",
    "body": "UPPSC",
    "section": "Other",
@@ -32,6 +102,26 @@
    "source": "uppsc.up.nic.in",
    "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdU1rAfXJ9TC9",
    "first_seen": true
+  },
+  {
+   "id": "fd0a57a6676efe8e",
+   "body": "RPSC",
+   "section": "Result",
+   "title": "Result Preamble for Asst. Prof. (College Education) - 2025 (Music Vocal)",
+   "heading": "RPSC Asst. Prof Result 2025",
+   "posted_date": "2026-12-24",
+   "source": "rpsc.rajasthan.gov.in",
+   "link": "https://rpsc.rajasthan.gov.in/Static/Result/E8C968610ADC4AF7B12C83D1E3ED7530.pdf"
+  },
+  {
+   "id": "f835732a6c8085b1",
+   "body": "UPSSSC",
+   "section": "Other",
+   "title": "विज्ञापन संख्या-21-परीक्षा/2026, राज्य ग्राम्य विकास संस्थान (ज्येष्ठ अनुदेशक संवर्ग) मुख्य परीक्षा (प्रा0अ0प0-2025)/21 के अंतर्गत मुख्य परीक्षा हेतु निर्धारित शुल्क जमा करने संबंधी सूचना।",
+   "heading": null,
+   "posted_date": "2026-12-24",
+   "source": "upsssc.gov.in",
+   "link": "https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdvRKiYE6aldfRrPSx/yhrx1H8dXCHvzHnk="
   },
   {
    "id": "e8d309b07bc6dd1c",
@@ -45,6 +135,46 @@
    "first_seen": true
   },
   {
+   "id": "e26662248d3deed2",
+   "body": "UPSSSC",
+   "section": "Other",
+   "title": "विज्ञापन संख्या-19-परीक्षा/2026, अवर अभियंता (कृषि) मुख्य परीक्षा (प्रा०अ०प०-2025)/19 के अंतर्गत मुख्य परीक्षा हेतु निर्धारित शुल्क जमा करने संबंधी सूचना।",
+   "heading": null,
+   "posted_date": "2026-12-24",
+   "source": "upsssc.gov.in",
+   "link": "https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdv32+6q5jeJc9v6PqR1E4oJjitkBK1Hj1g="
+  },
+  {
+   "id": "cbfcf49d3a880d4e",
+   "body": "UPSSSC",
+   "section": "Answer Key",
+   "title": "विज्ञापन संख्या-20-परीक्षा/2026, महाधिवक्ता कार्यालय (कम्प्यूटर संवर्ग) मुख्य परीक्षा (प्रा०अ०प०-2025)/20 की दिनांक 22-12-2026 को सम्पन्न लिखित परीक्षा की Provisional उत्तर कुंजी पर यदि आपत्ति हो तो दर्ज किये जाने के सम्बन्ध में ।",
+   "heading": null,
+   "posted_date": "2026-12-24",
+   "source": "upsssc.gov.in",
+   "link": "https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+fgybUrIGrRYA5rZwwQ2qA8aXA4dxxqxoU="
+  },
+  {
+   "id": "a7f8bfeaeb63c8d5",
+   "body": "UPSSSC",
+   "section": "Answer Key",
+   "title": "विज्ञापन संख्या-18-परीक्षा/2026, वेटनरी फार्मासिस्ट मुख्य परीक्षा (प्रा०अ०प०-2025)/18 की दिनांक 21-12-2026 को सम्पन्न लिखित परीक्षा की Provisional उत्तर कुंजी पर यदि आपत्ति हो तो दर्ज किये जाने के सम्बन्ध में ।",
+   "heading": null,
+   "posted_date": "2026-12-24",
+   "source": "upsssc.gov.in",
+   "link": "https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+c34BBQDZCWztvoHWtSzsUKivH7a2LS+N4="
+  },
+  {
+   "id": "a63a6d2b14ac623b",
+   "body": "UPSSSC",
+   "section": "Other",
+   "title": "विज्ञापन संख्या-23-परीक्षा/2026, क्षेत्रीय युवा कल्याण एवं प्रादेशिक विकास दल अधिकारी तथा व्यायाम प्रशिक्षक मुख्य परीक्षा (प्रा०अ0प0-2025)/23 के अंतर्गत मुख्य परीक्षा हेतु निर्धारित शुल्क जमा करने संबंधी सूचना।",
+   "heading": null,
+   "posted_date": "2026-12-24",
+   "source": "upsssc.gov.in",
+   "link": "https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdso7eGoOpPGOR8zCJgcA4xwdBnDrX8WQqE="
+  },
+  {
    "id": "926efccf30dec7dc",
    "body": "NTA",
    "section": "Other",
@@ -53,6 +183,26 @@
    "posted_date": "2026-12-24",
    "source": "nta.gov.in",
    "link": "https://nta.gov.in/cms/uploads/Notice_My_NTA_Profile_04250c9ceb.pdf"
+  },
+  {
+   "id": "8ecb0e04c18be4e7",
+   "body": "RPSC",
+   "section": "Result",
+   "title": "Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education) - 2025 (Accounts And Business Statistics (Abst))",
+   "heading": "RPSC Asst. Prof Result 2025",
+   "posted_date": "2026-12-24",
+   "source": "rpsc.rajasthan.gov.in",
+   "link": "https://rpsc.rajasthan.gov.in/Static/Result/4039A0E64DBC4B6DA3109E3154BD043C.pdf"
+  },
+  {
+   "id": "82ba8c84c29916cf",
+   "body": "UPSSSC",
+   "section": "Answer Key",
+   "title": "विज्ञापन संख्या-14-परीक्षा/2026, लेखा परीक्षक एवं सहायक लेखाकार मुख्य परीक्षा (प्रा०अ०प०-2025)/15 की दिनांक 20-12-2026 को सम्पन्न लिखित परीक्षा की Provisional उत्तर कुंजी पर यदि आपत्ति हो तो दर्ज किये जाने के सम्बन्ध में ।",
+   "heading": null,
+   "posted_date": "2026-12-24",
+   "source": "upsssc.gov.in",
+   "link": "https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+fT40LUhoR6jwARReNP53DMUMfAmHWxZME="
   },
   {
    "id": "7b3e185661f65631",
@@ -79,6 +229,16 @@
    "last_date": "2027-01-09"
   },
   {
+   "id": "5f239a392537deb7",
+   "body": "UPSSSC",
+   "section": "Answer Key",
+   "title": "विज्ञापन संख्या-17-परीक्षा/2026, पशुधन प्रसार अधिकारी मुख्य परीक्षा (प्रा०अ०प०-2025)/17 की दिनांक 21-12-2026 को सम्पन्न लिखित परीक्षा की Provisional उत्तर कुंजी पर यदि आपत्ति हो तो दर्ज किये जाने के सम्बन्ध में ।",
+   "heading": null,
+   "posted_date": "2026-12-24",
+   "source": "upsssc.gov.in",
+   "link": "https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+cSBkOf2Wzn5q0uecqAe1eZLE9ldOTRcb8="
+  },
+  {
    "id": "44328dd0b65375cf",
    "body": "NTA",
    "section": "Other",
@@ -87,6 +247,46 @@
    "posted_date": "2026-12-24",
    "source": "nta.gov.in",
    "link": "https://nta.gov.in/cms/uploads/Facility_to_withdraw_candidature_with_partial_refund_of_application_fee_JEE_Main_2027_Session_1_reg_640b42c474.pdf"
+  },
+  {
+   "id": "38b2eaf6ae44fe25",
+   "body": "RPSC",
+   "section": "Result",
+   "title": "Result Preamble and Cutoff Marks (Reserve List) for Asst. Prof. (College Education) - 2025 (Accounts And Business Statistics (Abst))",
+   "heading": "RPSC Asst. Prof Result 2025",
+   "posted_date": "2026-12-24",
+   "source": "rpsc.rajasthan.gov.in",
+   "link": "https://rpsc.rajasthan.gov.in/Static/Result/30B812F98AF14CBB92695900633C6448.pdf"
+  },
+  {
+   "id": "331190ca9a870a05",
+   "body": "RPSC",
+   "section": "Result",
+   "title": "Result Preamble of 01 Candidate (Provisional List for Eligibility Checking) for Sr. Teacher (Sec. Edu.) Comp. Exam - 2025 (Social Science).",
+   "heading": "RPSC 01 Candidate Sr. Teacher Result 2025",
+   "posted_date": "2026-12-24",
+   "source": "rpsc.rajasthan.gov.in",
+   "link": "https://rpsc.rajasthan.gov.in/Static/Result/B585D2E9FB5A4E22BE4EB8ED86E242FA.pdf"
+  },
+  {
+   "id": "17e490207957376a",
+   "body": "UPSSSC",
+   "section": "Other",
+   "title": "विज्ञापन संख्या-22-परीक्षा/2026, खेल निदेशालय मुख्य परीक्षा (प्रा0अ0प0-2025)/22 के अंतर्गत मुख्य परीक्षा हेतु निर्धारित शुल्क जमा करने संबंधी सूचना।",
+   "heading": null,
+   "posted_date": "2026-12-24",
+   "source": "upsssc.gov.in",
+   "link": "https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfduQpQMGswoCONZNpf3VWH5ezOE0RjaP7jU="
+  },
+  {
+   "id": "018bc31991046f40",
+   "body": "UPSSSC",
+   "section": "Answer Key",
+   "title": "विज्ञापन संख्या-09-परीक्षा/2026, विधान भवन रक्षक एवं विधान भवन आग्निक / अग्निरक्षक मुख्य परीक्षा (प्रा०अ०प०-2025)/10 की दिनांक 20-12-2026 को सम्पन्न लिखित परीक्षा की Provisional उत्तर कुंजी पर यदि आपत्ति हो तो दर्ज किये जाने के सम्बन्ध में ।",
+   "heading": null,
+   "posted_date": "2026-12-24",
+   "source": "upsssc.gov.in",
+   "link": "https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+c6TcG67wtgHBXM8hlgmti1wiNYc6fIPCI="
   },
   {
    "id": "f8f279bd42db5e41",
@@ -99,6 +299,16 @@
    "link": "https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAANq2r92qS7mjTliQ7rwv6td9ZnyaraHMik="
   },
   {
+   "id": "e3c1d25a3c16d2df",
+   "body": "UPSSSC",
+   "section": "Result",
+   "title": "आयोग के विज्ञापन संख्या-23-परीक्षा/2026, क्षेत्रीय युवा कल्याण एवं प्रादेशिक विकास दल अधिकारी तथा व्यायाम प्रशिक्षक मुख्य परीक्षा (प्रा०अ0प0-2025)/23 के अंतर्गत मुख्य परीक्षा हेतु शार्टलिस्ट किये गये अभ्यर्थियों का परिणाम ।",
+   "heading": null,
+   "posted_date": "2026-12-23",
+   "source": "upsssc.gov.in",
+   "link": "https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyocdG0O8S2I56z/TwgfBquhltQ9wEdUEY="
+  },
+  {
    "id": "a45392cf9778555e",
    "body": "UPSSSC",
    "section": "Answer Key",
@@ -107,6 +317,16 @@
    "posted_date": "2026-12-23",
    "source": "upsssc.gov.in",
    "link": "https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAANziXfoK896tDfbpgmCcJuN14xBHGpA1wk="
+  },
+  {
+   "id": "9fcb52bdaf2c481e",
+   "body": "UPSSSC",
+   "section": "Result",
+   "title": "आयोग के विज्ञापन संख्या-22-परीक्षा/2026, खेल निदेशालय मुख्य परीक्षा (प्रा0अ0प0-2025)/22 के अंतर्गत मुख्य परीक्षा हेतु शार्टलिस्ट किये गये अभ्यर्थियों का परिणाम ।",
+   "heading": null,
+   "posted_date": "2026-12-23",
+   "source": "upsssc.gov.in",
+   "link": "https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyYdxeZZ+EQY1CIY14vO+GmKpKIsk2dNCY="
   },
   {
    "id": "7a421c94fda3e20b",
@@ -150,6 +370,16 @@
    "first_seen": true
   },
   {
+   "id": "5411e99dde805cf5",
+   "body": "UPESSC",
+   "section": "Answer Key",
+   "title": "विo संo 01/2021 TGT (प्रशिक्षित स्नातक) कला, सामाजिक विज्ञान, गृह विज्ञान की संशोधित उत्तर कुंजी दिनांक 26.10.2021 को चुनौती देते हुये माo उच्च न्यायालय में याची के निस्तारित आदेश पर अच्छादित प्रश्नों / उत्तर संबंधित – विज्ञप्ति",
+   "heading": null,
+   "posted_date": "2026-12-23",
+   "source": "upessc.up.gov.in",
+   "link": "https://upessc.up.gov.in/Notice/e285-a600-49e9-f62e-19a4.pdf"
+  },
+  {
    "id": "5140bcb6d5a0e22f",
    "body": "NTA",
    "section": "Other",
@@ -178,6 +408,16 @@
    "posted_date": "2026-12-23",
    "source": "upsssc.gov.in",
    "link": "https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAAOlgTi2f550rirUU4davUkit4daQa7wDYI="
+  },
+  {
+   "id": "2efca30d43c1d6c6",
+   "body": "UPESSC",
+   "section": "Other",
+   "title": "विज्ञापन संख्या 07/2026 TGT (सहायक अध्यापक) के तहत लंबित याचिकाओं के OBC, SC एवं ST वर्ग के याची अभ्यर्थियों के लिए आवेदन लिंक 23 से 26 दिसंबर 2026 (शाम 5 बजे तक) उपलब्ध रहेगा। परीक्षा की तिथि: 02 जनवरी 2027 एवं – आवेदन लिंक विज्ञप्ति",
+   "heading": null,
+   "posted_date": "2026-12-23",
+   "source": "upessc.up.gov.in",
+   "link": "https://upessc.up.gov.in/Notice/2535-d02e-485d-2b32-a502.pdf"
   },
   {
    "id": "12235ec542b38f6b",
@@ -448,16 +688,6 @@
    "posted_date": "2026-12-18",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/PressNotes/740A8435-CC92-49D7-A228-0620243CF7D5.pdf"
-  },
-  {
-   "id": "dfd34fe1635a9a79",
-   "body": "UPSSSC",
-   "section": "Other",
-   "title": "विज्ञापन संख्या-16(4)/2016 के अंतर्गत अनुदेशक मशीनिष्ट के पद हेतु साक्षात्कार पत्र जारी किये जाने के सम्बन्ध में ।",
-   "heading": null,
-   "posted_date": "2026-12-18",
-   "source": "upsssc.gov.in",
-   "link": "https://upsssc.gov.in/ViewPdf.aspx?MDU0wk1bqaoX7q9X1ptAlugR++SBudayAMDf5Wu66NY="
   },
   {
    "id": "c44d4eb46a5e97dd",
@@ -769,16 +999,6 @@
    "posted_date": "2026-12-16",
    "source": "rssb.rajasthan.gov.in",
    "link": "https://rssb.rajasthan.gov.in/storage/news_item/1797422080.pdf"
-  },
-  {
-   "id": "24091fc96974570a",
-   "body": "RPSC",
-   "section": "Other",
-   "title": "Interview Letter for the post of Librarian, Sanskrit College Education Deptt. (Adv. No. 18/2023-24 Date 06-03-2024)",
-   "heading": null,
-   "posted_date": "2026-12-16",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=EL&LinkType=I"
   },
   {
    "id": "1dfb0de77d53304d",
@@ -2367,16 +2587,6 @@
    "posted_date": "2026-12-02",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/RecruitmentAdvertisements/D8F302E8E2904CC6AB13CE4971BD9944.pdf"
-  },
-  {
-   "id": "d0fa4ac1247fb1dd",
-   "body": "UPSSSC",
-   "section": "Other",
-   "title": "विज्ञापन संख्या-16 (4)/2016 के अंतर्गत निदेशक, प्रशिक्षण एवं सेवायोजन विभाग, उत्तर प्रदेश, लखनऊ के नियंत्रणाधीन अनुदेशक मशीनिष्ट के पद हेतु साक्षात्कार आयोजित किये जाने के सम्बन्ध में ।",
-   "heading": null,
-   "posted_date": "2026-12-02",
-   "source": "upsssc.gov.in",
-   "link": "https://upsssc.gov.in/ViewPdf.aspx?gNpENB7hIBNGiy9lvefCgDWNe2dk9MTlUr51YXV/R6s="
   },
   {
    "id": "cf9c711d88834853",
@@ -4033,96 +4243,6 @@
    "link": "https://nta.gov.in/cms/uploads/Notice_20261030202143_07672af4ba_fb90cdd8da.pdf"
   },
   {
-   "id": "90d4b048d3578957",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Provisional List for Eligibility Checking) for Sr. Teacher (Sec. Edu.) Comp. Exam - 2025 (Punjabi)",
-   "heading": "RPSC Sr. Teacher Result 2025",
-   "posted_date": "2026-10-29",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/A2F009A5F8524EE68768C021B2A30091.pdf"
-  },
-  {
-   "id": "635681d1507ef6d6",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble for Sr. Teacher (Sec. Edu.) Comp. Exam - 2025 (Gujarati)",
-   "heading": "RPSC Sr. Teacher Result 2025",
-   "posted_date": "2026-10-29",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/C9F3F4CC860845C997938B802C4FAC0F.pdf"
-  },
-  {
-   "id": "5ced63929ff78bd1",
-   "body": "RPSC",
-   "section": "Other",
-   "title": "Press Note Regarding Online Detailed Application Form for Sr. Teacher (Sec. Edu.) Comp. Exam - 2025 (Social Science, Hindi)",
-   "heading": null,
-   "posted_date": "2026-10-29",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/PressNotes/A76535B3-2C73-48C5-99CE-ED10D167944E.pdf"
-  },
-  {
-   "id": "1f50ef2140e05416",
-   "body": "RPSC",
-   "section": "Other",
-   "title": "List of Disqualified Candidates for Sr. Teacher (Sec. Edu.) Comp. Exam - 2025 (Punjabi)",
-   "heading": null,
-   "posted_date": "2026-10-29",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/8A702B7E31474798A3DCFB7469B8C14E.pdf"
-  },
-  {
-   "id": "fa63814e8371884d",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Main Merit List for Lecturer (Ayurved Dept.) - 2025 (Agad Tantra)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/7BFA12ADC3B9465089F8ECC415D34B5F.pdf"
-  },
-  {
-   "id": "f56c8b79624933e2",
-   "body": "RPSC",
-   "section": "Answer Key",
-   "title": "Final Answer Key for Lecturer (Ayurved Dept.) Exam-2025 (Shalakya Tantra)",
-   "heading": "RPSC Lecturer Answer Key 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/5FF292EC-4BEA-449A-BA38-F4574743D04D.pdf"
-  },
-  {
-   "id": "eade22638e081db3",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Main Merit List for Lecturer (Ayurved Dept.) - 2025 (Kayachikitsa)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/29C9A8DE1CCA460FA8DA0F862F483FEC.pdf"
-  },
-  {
-   "id": "db88b0ecefe874fe",
-   "body": "RPSC",
-   "section": "Answer Key",
-   "title": "Final Answer Key for Lecturer (Ayurved Dept.) Exam-2025 (Kayachikitsa)",
-   "heading": "RPSC Lecturer Answer Key 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/08C163C1-8CAB-4826-A7E6-850125FD4C59.pdf"
-  },
-  {
-   "id": "cf5d48e4067645a3",
-   "body": "RPSC",
-   "section": "Answer Key",
-   "title": "Final Answer Key for Lecturer (Ayurved Dept.) Exam-2025 (Panchkarma)",
-   "heading": "RPSC Lecturer Answer Key 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/27EB8308-310B-4203-8834-89CF78A20AE7.pdf"
-  },
-  {
    "id": "c8e3504a7faac100",
    "body": "UPESSC",
    "section": "Other",
@@ -4131,66 +4251,6 @@
    "posted_date": "2026-10-28",
    "source": "upessc.up.gov.in",
    "link": "https://upessc.up.gov.in/Notice/4b1f-907a-4508-5c3a-0c65.pdf"
-  },
-  {
-   "id": "bbf41d4ea3be0c42",
-   "body": "RPSC",
-   "section": "Other",
-   "title": "List of Disqualified Candidates for Sr. Teacher (Sec. Edu.) Comp. Exam - 2025 (Mathematics)",
-   "heading": null,
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/E5EFDDEF7BA64669A9581EFEEC8CD66A.pdf"
-  },
-  {
-   "id": "aafc72948533c827",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Main Merit List for Lecturer (Ayurved Dept.) - 2025 (Prasooti Tantra And Stree Roga)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/DC1EF1D976A44DDE83C434A5F49683C3.pdf"
-  },
-  {
-   "id": "a63225791508f497",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Main Merit List for Lecturer (Ayurved Dept.) - 2025 (Kaumarbhritya)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/61F2AFA092E3466685607FEFBB2F6925.pdf"
-  },
-  {
-   "id": "8fa5bc043fa80b81",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Provisional List for Eligibility Checking) for Sr. Teacher (Sec. Edu.) Comp. Exam - 2025 (Mathematics)",
-   "heading": "RPSC Sr. Teacher Result 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/4AD503915DB84384BB2391C863ED4C90.pdf"
-  },
-  {
-   "id": "8ef9deb99351ef69",
-   "body": "RPSC",
-   "section": "Answer Key",
-   "title": "Final Answer Key for Lecturer (Ayurved Dept.) Exam-2025 (Agad Tantra)",
-   "heading": "RPSC Lecturer Answer Key 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D3AC6CDA-1AA8-4EBC-A1E2-CE5886BFE14E.pdf"
-  },
-  {
-   "id": "874fab9946c3fe37",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Main Merit List for Lecturer (Ayurved Dept.) - 2025 (Samhita (Maulik Siddhant))",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/8FB8CF472F684AAF9234BF92D19E61DC.pdf"
   },
   {
    "id": "861c897922be98d0",
@@ -4203,96 +4263,6 @@
    "link": "https://nta.gov.in/cms/uploads/Notice_20261028220547_7fe2cf386e.pdf"
   },
   {
-   "id": "7dae11401e5e1b5c",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Provisional List for Eligibility Checking) for Sr. Teacher (Sec. Edu.) Comp. Exam - 2025 (Sindhi)",
-   "heading": "RPSC Sr. Teacher Result 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/D448285D8B354D708148013BF90C803B.pdf"
-  },
-  {
-   "id": "730f2bdee446a2a4",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Main Merit List for Lecturer (Ayurved Dept.) - 2025 (Panchkarma)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/349B44EF74AF49AE8ABA16F40EFE9A6A.pdf"
-  },
-  {
-   "id": "6054f619076ab0e9",
-   "body": "RPSC",
-   "section": "Answer Key",
-   "title": "Final Answer Key for Lecturer (Ayurved Dept.) Exam-2025 (Swasthvritta)",
-   "heading": "RPSC Lecturer Answer Key 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/3A8E1556-1728-4305-85B3-51DF798F7861.pdf"
-  },
-  {
-   "id": "5e7d38b78ffddc67",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Main Merit List for Lecturer (Ayurved Dept.) - 2025 (Shalakya Tantra)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/6EBAEAE80FF7472BAF4F59248337C718.pdf"
-  },
-  {
-   "id": "5835c0178bbf1ec8",
-   "body": "RPSC",
-   "section": "Answer Key",
-   "title": "Final Answer Key for Lecturer (Ayurved Dept.) Exam-2025 (Prasooti Tantra And Stree Roga)",
-   "heading": "RPSC Lecturer Answer Key 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/AD471DFF-8865-438B-8E7C-EA0832B5DEEF.pdf"
-  },
-  {
-   "id": "575dbdc53907af70",
-   "body": "RPSC",
-   "section": "Answer Key",
-   "title": "Final Answer Key for Lecturer (Ayurved Dept.) Exam-2025 (Samhita (Maulik Siddhant))",
-   "heading": "RPSC Lecturer Answer Key 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/92ADD780-8613-464A-9F34-2FB53FA174A6.pdf"
-  },
-  {
-   "id": "486a168488cb6963",
-   "body": "RPSC",
-   "section": "Answer Key",
-   "title": "Final Answer Key for Lecturer (Ayurved Dept.) Exam-2025 (Kaumarbhritya)",
-   "heading": "RPSC Lecturer Answer Key 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/D7728C7E-ECC8-4352-908A-6A908BC563E3.pdf"
-  },
-  {
-   "id": "30a38bb9ac3caaf6",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Main Merit List for Lecturer (Ayurved Dept.) - 2025 (Swasthvritta)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-28",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/8F246B4170C24D3D850CD9E14AD83BA2.pdf"
-  },
-  {
-   "id": "b583f46585b59e23",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Provisional List for Eligibility Checking) for Sr. Teacher (Sec. Edu.) Comp. Exam - 2025 (English)",
-   "heading": "RPSC Sr. Teacher Result 2025",
-   "posted_date": "2026-10-27",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/6A2D78D6754F432081F2A372ACD862F2.pdf"
-  },
-  {
    "id": "a6fd866b83fa93f2",
    "body": "NTA",
    "section": "Other",
@@ -4301,16 +4271,6 @@
    "posted_date": "2026-10-27",
    "source": "nta.gov.in",
    "link": "https://nta.gov.in/cms/uploads/Notice_20261027133408_3ad59892fe.pdf"
-  },
-  {
-   "id": "a637960d7a4dd2d7",
-   "body": "RPSC",
-   "section": "Other",
-   "title": "List of Disqualified Candidates for Sr. Teacher (Sec. Edu.) Comp. Exam - 2025 (English)",
-   "heading": null,
-   "posted_date": "2026-10-27",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/3F3842490A504271AFAD8E7D2C11DABE.pdf"
   },
   {
    "id": "5df8337c75228f07",
@@ -4323,136 +4283,6 @@
    "link": "https://nta.gov.in/cms/uploads/Notice_20261027235155_e6b634d432.pdf"
   },
   {
-   "id": "4cdc5110c5c7f227",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Provisional List for Eligibility Checking) for Sr. Teacher (Sec. Edu.) Comp. Exam - 2025 (Urdu)",
-   "heading": "RPSC Sr. Teacher Result 2025",
-   "posted_date": "2026-10-27",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/3274CA3402EA44DEB703B253B96F3F5F.pdf"
-  },
-  {
-   "id": "0d5805008a79460e",
-   "body": "RPSC",
-   "section": "Other",
-   "title": "List of Disqualified Candidates for Sr. Teacher (Sec. Edu.) Comp. Exam - 2025 (Urdu)",
-   "heading": null,
-   "posted_date": "2026-10-27",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/4A77F800E0DC428C90DAF29D0DB8D66E.pdf"
-  },
-  {
-   "id": "f92a7482d5f5ce2a",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Reserve List) for Lecturer (Ayurved Dept.) - 2025 (Panchkarma)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-26",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/CD5DCB72FDE24FB0B96E0D4AD8B94A1C.pdf"
-  },
-  {
-   "id": "f01875eee966163b",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Main List) for Lecturer (Ayurved Dept.) - 2025 (Kaumarbhritya)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-26",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/FDEC4FB0EB5349DDAC7963E70E9FC4A5.pdf"
-  },
-  {
-   "id": "ee2f20aa5df39233",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Reserve List) for Lecturer (Ayurved Dept.) - 2025 (Swasthvritta)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-26",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/F3C5489D2679403687EFB3AD5EE7DE16.pdf"
-  },
-  {
-   "id": "a484ffdf083f1464",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Main List) for Lecturer (Ayurved Dept.) - 2025 (Swasthvritta)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-26",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/029FCA19364C47ABA1F99CF0D30B32A8.pdf"
-  },
-  {
-   "id": "9a76620a88153651",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Main List) for Lecturer (Ayurved Dept.) - 2025 (Shalakya Tantra)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-26",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/2EC73F4201004515A26AF0016444C75E.pdf"
-  },
-  {
-   "id": "948d3d80a386f958",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Main List) for Lecturer (Ayurved Dept.) - 2025 (Samhita (Maulik Siddhant))",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-26",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/372128AD05DF4117BBD6E6443D3413AB.pdf"
-  },
-  {
-   "id": "6f3a878aec4e8f17",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Reserve List) for Lecturer (Ayurved Dept.) - 2025 (Kaumarbhritya)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-26",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/73AD9A7EEF8A4105A2D67D960173A6C4.pdf"
-  },
-  {
-   "id": "658a867499d7d380",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Reserve List) for Lecturer (Ayurved Dept.) - 2025 (Samhita (Maulik Siddhant))",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-26",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/BFF0ACA3E1BC47C79FEB87A99BC3F284.pdf"
-  },
-  {
-   "id": "5bcb9b64843eeaab",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Main List) for Lecturer (Ayurved Dept.) - 2025 (Panchkarma)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-26",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/820DDF20D928490787E22E9F74690831.pdf"
-  },
-  {
-   "id": "52592ae246d9d73f",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Main List) for Lecturer (Ayurved Dept.) - 2025 (Kayachikitsa)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-26",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/D0B6334708F34347B13F1574BB22EBF8.pdf"
-  },
-  {
-   "id": "5200081808bfca93",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Reserve List) for Lecturer (Ayurved Dept.) - 2025 (Shalakya Tantra)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-26",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/9DECD155F4D4498BB0FCE14CD246A372.pdf"
-  },
-  {
    "id": "1d69738687d8c660",
    "body": "NTA",
    "section": "Other",
@@ -4461,16 +4291,6 @@
    "posted_date": "2026-10-26",
    "source": "nta.gov.in",
    "link": "https://nta.gov.in/cms/uploads/Notice_20261026114247_73f1cc0d10.pdf"
-  },
-  {
-   "id": "0c31423ff07bc6b6",
-   "body": "RPSC",
-   "section": "Result",
-   "title": "Result Preamble and Cutoff Marks (Reserve List) for Lecturer (Ayurved Dept.) - 2025 (Kayachikitsa)",
-   "heading": "RPSC Lecturer Result 2025",
-   "posted_date": "2026-10-26",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/8ECD64127A7D4719BBA09C0A9B9443A9.pdf"
   },
   {
    "id": "a72d78a254892db1",
