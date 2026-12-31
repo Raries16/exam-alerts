@@ -1,7 +1,47 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-24T17:43:23+00:00",
+ "generated_at": "2026-12-31T10:50:30+00:00",
  "notifications": [
+  {
+   "id": "8d1e6b72d3d54357",
+   "category": "IBPS",
+   "title": "NABFID – Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis)",
+   "posted_date": "2026-12-31",
+   "applications_open": "2026-12-31",
+   "last_date": "2027-01-21",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/nabsagnov26/"
+  },
+  {
+   "id": "5f16dd84bd97b24e",
+   "category": "IBPS",
+   "title": "NABFID – Recruitment of Officers (Senior Analyst Grade) on Fixed Term Basis (On Contract)",
+   "posted_date": "2026-12-31",
+   "applications_open": "2026-12-31",
+   "last_date": "2027-01-21",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/naboftnov26/"
+  },
+  {
+   "id": "7077810afa282336",
+   "category": "IBPS",
+   "title": "OICL – Recruitment of 596 Administrative Officers (Scale-I)",
+   "posted_date": "2026-12-29",
+   "applications_open": "2026-12-29",
+   "last_date": "2027-01-12",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/oiclaoapr26/"
+  },
+  {
+   "id": "ad487aeacb10599b",
+   "category": "IBPS",
+   "title": "UIICL – Recruitment of Assistant",
+   "posted_date": "2026-12-26",
+   "applications_open": "2026-12-26",
+   "last_date": "2027-01-14",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/uiiclajul26/"
+  },
   {
    "id": "7b3e185661f65631",
    "category": "IBPS",

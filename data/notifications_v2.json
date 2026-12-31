@@ -1,7 +1,41 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-30T21:21:20+00:00",
+ "generated_at": "2026-12-31T10:50:30+00:00",
  "notifications": [
+  {
+   "id": "8d1e6b72d3d54357",
+   "body": "NABFID",
+   "section": "Latest Job",
+   "title": "NABFID – Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis)",
+   "heading": "NABFID Officers Full Term Recruitment 2026",
+   "posted_date": "2026-12-31",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/nabsagnov26/",
+   "applications_open": "2026-12-31",
+   "last_date": "2027-01-21"
+  },
+  {
+   "id": "664bbf30dd270b35",
+   "body": "NTA",
+   "section": "Answer Key",
+   "title": "Display of OMR Answer Sheets, Recorded Responses and Provisional Answer Keys of the RMSCET December-2026",
+   "heading": null,
+   "posted_date": "2026-12-31",
+   "source": "nta.gov.in",
+   "link": "https://nta.gov.in/cms/uploads/Display_of_OMR_Answer_Sheets_Recorded_Responses_and_Provisional_Answer_Keys_of_the_RMSCET_December_2026_1_21c928902c.pdf"
+  },
+  {
+   "id": "5f16dd84bd97b24e",
+   "body": "NABFID",
+   "section": "Latest Job",
+   "title": "NABFID – Recruitment of Officers (Senior Analyst Grade) on Fixed Term Basis (On Contract)",
+   "heading": "NABFID Officers Fixed Term Basis Recruitment 2026",
+   "posted_date": "2026-12-31",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/naboftnov26/",
+   "applications_open": "2026-12-31",
+   "last_date": "2027-01-21"
+  },
   {
    "id": "bb9b5cd0ad98abe0",
    "body": "NTA",
@@ -61,6 +95,18 @@
    "posted_date": "2026-12-30",
    "source": "nta.gov.in",
    "link": "https://nta.gov.in/cms/uploads/2_Compliance_Affidavit_Dated_03_08_2026_of_UOI_in_WPC_No_651_of_2026_before_Supreme_Court_9ae6e7213c.pdf"
+  },
+  {
+   "id": "7077810afa282336",
+   "body": "OICL",
+   "section": "Latest Job",
+   "title": "OICL – Recruitment of 596 Administrative Officers (Scale-I)",
+   "heading": "OICL 596 Administrative Officers Recruitment 2026",
+   "posted_date": "2026-12-29",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/oiclaoapr26/",
+   "applications_open": "2026-12-29",
+   "last_date": "2027-01-12"
   },
   {
    "id": "c41e55afc110d18f",
@@ -221,6 +267,18 @@
    "posted_date": "2026-12-27",
    "source": "nta.gov.in",
    "link": "https://nta.gov.in/cms/uploads/Display_of_provisional_answer_key_s_and_question_paper_with_recorded_responses_for_inviting_challenges_to_the_provisional_answer_key_s_of_UGC_NET_December_2026_Exam_27_12_2026_1_7c65286d4c.pdf"
+  },
+  {
+   "id": "ad487aeacb10599b",
+   "body": "UIICL",
+   "section": "Latest Job",
+   "title": "UIICL – Recruitment of Assistant",
+   "heading": "UIICL Assistant Recruitment 2026",
+   "posted_date": "2026-12-26",
+   "source": "ibps.in",
+   "link": "https://ibpsreg.ibps.in/uiiclajul26/",
+   "applications_open": "2026-12-26",
+   "last_date": "2027-01-14"
   },
   {
    "id": "3340711ca0731b8a",
