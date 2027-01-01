@@ -1,7 +1,17 @@
 {
  "is_sample": false,
- "generated_at": "2027-01-01T10:05:49+00:00",
+ "generated_at": "2027-01-01T15:18:51+00:00",
  "notifications": [
+  {
+   "id": "cf78e2311ff0986b",
+   "body": "NTA",
+   "section": "Admit Card",
+   "title": "Display of Admit Cards for the Candidates of Course Code IMB26_MG250 – SWAYAM July 2026 Semester Examination – reg.",
+   "heading": "NTA SWAYAM July Semester Admit Card 2026",
+   "posted_date": "2027-01-01",
+   "source": "nta.gov.in",
+   "link": "https://nta.gov.in/cms/uploads/Display_of_Admit_Cards_for_the_Candidates_of_Course_Code_IMB_26_MG_250_SWAYAM_July_2026_Semester_Examination_reg_def2c3d3c5.pdf"
+  },
   {
    "id": "cf6bc09ee73907a2",
    "body": "UPSSSC",
@@ -21,6 +31,26 @@
    "posted_date": "2027-01-01",
    "source": "upsssc.gov.in",
    "link": "https://upsssc.gov.in/ViewPdf.aspx?fqzFouj/ZhcdgOL5s6o4dlb/yva+CA5SIphfUoPRw50="
+  },
+  {
+   "id": "158f436562840839",
+   "body": "RSSB",
+   "section": "Other",
+   "title": "Contractual Teaching Associate (Raj-CES) 2026 : Order Regarding Additional Last Chance for Editing Online Application Form",
+   "heading": null,
+   "posted_date": "2027-01-01",
+   "source": "rssb.rajasthan.gov.in",
+   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1798808609.pdf"
+  },
+  {
+   "id": "108ed097286c43d4",
+   "body": "UPSSSC",
+   "section": "Other",
+   "title": "विज्ञापन संख्या-01-परीक्षा/2027, सहायक उपनियंत्रक मुख्य परीक्षा (प्रा0अ0प0-2025-26)/01 का विज्ञापन ।",
+   "heading": null,
+   "posted_date": "2027-01-01",
+   "source": "upsssc.gov.in",
+   "link": "https://upsssc.gov.in/ViewPdf.aspx?ropTJRYN83gVoPTV+148LjPqsrs45NedcnQ+dPA1aTA="
   },
   {
    "id": "c9ac8da66eb2067f",
@@ -571,14 +601,14 @@
    "last_date": "2027-01-14"
   },
   {
-   "id": "3340711ca0731b8a",
+   "id": "556ecd0714e21457",
    "body": "UPESSC",
    "section": "Result",
    "title": "विo संo 01/2021 TGT (प्रशिक्षित स्नातक) कला, सामाजिक विज्ञान, गृह विज्ञान में मा० उच्च न्यायालय में योजित याचिका संख्या-16159/2021 एवं विशेष अपील सं 467/2026 में पारित आदेश के अनुपालन में सम्बन्धित याचीगणों का – औपबंधिक रुप से विषयवार श्रेणीवार चयन परिणाम एवं विज्ञप्ति",
    "heading": null,
    "posted_date": "2026-12-26",
    "source": "upessc.up.gov.in",
-   "link": "https://upessc.up.gov.in/Notice/ca34-40ff-4002-3257-3708.pdf"
+   "link": "https://upessc.up.gov.in/Notice/c0df-6556-4d6c-2f09-7fb2.pdf"
   },
   {
    "id": "e28fa9790d82ba39",
@@ -798,6 +828,16 @@
    "link": "https://nta.gov.in/cms/uploads/Public_Notice_dated_23_12_2026_42c8415e31.pdf"
   },
   {
+   "id": "48d281fafa55a0f1",
+   "body": "RSSB",
+   "section": "Other",
+   "title": "Forester 2026 : Schedule For Document Verification of Provisionally Selected Candidate",
+   "heading": null,
+   "posted_date": "2026-12-23",
+   "source": "rssb.rajasthan.gov.in",
+   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1798795475.pdf"
+  },
+  {
    "id": "43794212d0699f2d",
    "body": "UPSSSC",
    "section": "Other",
@@ -846,6 +886,26 @@
    "posted_date": "2026-12-22",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FEE41C1F-E870-453E-8E71-1CDC58C6DE14.pdf"
+  },
+  {
+   "id": "f3751bbd8a5dbac4",
+   "body": "RSSB",
+   "section": "Other",
+   "title": "Forester 2026 : Schedule and Instructions Regarding Document Verification for Absent candidates",
+   "heading": null,
+   "posted_date": "2026-12-22",
+   "source": "rssb.rajasthan.gov.in",
+   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1798795831.pdf"
+  },
+  {
+   "id": "d879cb255a9fc72f",
+   "body": "RSSB",
+   "section": "Other",
+   "title": "Contractual Teaching Associate (Raj-CES) 2026 : Last Chance of Editing for online application form",
+   "heading": null,
+   "posted_date": "2026-12-22",
+   "source": "rssb.rajasthan.gov.in",
+   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1798795629.pdf"
   },
   {
    "id": "d4bbd443e43cbb5e",
@@ -1008,16 +1068,6 @@
    "link": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/3C856C9B-3C2A-47CE-853D-D42CAF796688.pdf"
   },
   {
-   "id": "ecfc3b761fb6beb7",
-   "body": "RSSB",
-   "section": "Other",
-   "title": "Lab Assistant 2026 : Document Verification Schedule for Provisionally Selected Candidates under PH, Outstanding Sportspersons and Lab Boy Categories (Scrutiny Form, Checklist & Formats)",
-   "heading": null,
-   "posted_date": "2026-12-20",
-   "source": "rssb.rajasthan.gov.in",
-   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1797743240.pdf"
-  },
-  {
    "id": "d3ab84f1bde02683",
    "body": "NTA",
    "section": "Other",
@@ -1056,16 +1106,6 @@
    "posted_date": "2026-12-19",
    "source": "upessc.up.gov.in",
    "link": "https://upessc.up.gov.in/Notice/2b25-efe2-4894-8dc9-b9da.pdf"
-  },
-  {
-   "id": "f667b1c86529f078",
-   "body": "RSSB",
-   "section": "Other",
-   "title": "Common Eligibility Test(Senior Secondary Level) 2026 : Press Note For Question Objection",
-   "heading": null,
-   "posted_date": "2026-12-18",
-   "source": "rssb.rajasthan.gov.in",
-   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1797596077.pdf"
   },
   {
    "id": "f414f859afbfd52e",
@@ -1308,26 +1348,6 @@
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/94A08FECC1C74ACEB32D5AC886E86530.pdf"
   },
   {
-   "id": "9a1deee1b8b61fb3",
-   "body": "RSSB",
-   "section": "Latest Job",
-   "title": "Common Eligibility Test(Graduation Level) 2026 : Advertisement regarding Exam Schedule (Date & Time) and Important Instructions",
-   "heading": "RSSB Common Eligibility Test Recruitment 2026",
-   "posted_date": "2026-12-16",
-   "source": "rssb.rajasthan.gov.in",
-   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1797489616.pdf"
-  },
-  {
-   "id": "99f15fa09e8f4242",
-   "body": "RSSB",
-   "section": "Other",
-   "title": "Lab Attendant 2025 : District List for Exam",
-   "heading": null,
-   "posted_date": "2026-12-16",
-   "source": "rssb.rajasthan.gov.in",
-   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1797443394.pdf"
-  },
-  {
    "id": "93c643a0dfc8627b",
    "body": "SSC",
    "section": "Result",
@@ -1379,16 +1399,6 @@
    "first_seen": true
   },
   {
-   "id": "30a19ac182259e88",
-   "body": "RSSB",
-   "section": "Other",
-   "title": "Basic and Senior Computer Instructor 2026 : Last chance of Document Verification for Absent Candidates",
-   "heading": null,
-   "posted_date": "2026-12-16",
-   "source": "rssb.rajasthan.gov.in",
-   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1797422080.pdf"
-  },
-  {
    "id": "1dfb0de77d53304d",
    "body": "RPSC",
    "section": "Result",
@@ -1399,16 +1409,6 @@
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/576F799A2B6B4C0F977E45B2F8B1D5CA.pdf"
   },
   {
-   "id": "1b8dd8fb56df8b0d",
-   "body": "RSSB",
-   "section": "Other",
-   "title": "Lab Attendant 2025 : Press Note Regarding Withdrawal of Online Application Form",
-   "heading": null,
-   "posted_date": "2026-12-16",
-   "source": "rssb.rajasthan.gov.in",
-   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1797443264.pdf"
-  },
-  {
    "id": "0bd43fb4f67e5b10",
    "body": "RPSC",
    "section": "Other",
@@ -1417,16 +1417,6 @@
    "posted_date": "2026-12-16",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/86C4351C-E7D3-4F48-8D5D-0F0485800A01.pdf"
-  },
-  {
-   "id": "fe3c95e0f1387452",
-   "body": "RSSB",
-   "section": "Other",
-   "title": "Contractual Teaching Associate (Raj-CES) 2026 : Question Papers- Agricultural Economics (Download Link)",
-   "heading": null,
-   "posted_date": "2026-12-15",
-   "source": "rssb.rajasthan.gov.in",
-   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1797335177.pdf"
   },
   {
    "id": "bd068013bcfbe8d4",
@@ -1447,16 +1437,6 @@
    "posted_date": "2026-12-15",
    "source": "ssc.gov.in",
    "link": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SICPO_2026_P1_Tentative_asnwer_key_15122026.pdf"
-  },
-  {
-   "id": "91f223c1262417da",
-   "body": "RSSB",
-   "section": "Result",
-   "title": "Conductor 2024 : Cut-off Marks for Additional Candidates Considered for Document Verification",
-   "heading": "RSSB Conductor Result 2024",
-   "posted_date": "2026-12-15",
-   "source": "rssb.rajasthan.gov.in",
-   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1797337824.pdf"
   },
   {
    "id": "c34d400233bbf6ef",
@@ -1599,16 +1579,6 @@
    "link": "https://upessc.up.gov.in/Notice/b569-5ce1-4f3e-a917-48ff.pdf"
   },
   {
-   "id": "956b757709d83f26",
-   "body": "RSSB",
-   "section": "Other",
-   "title": "Forester 2026 : Schedule and Instructions Regarding Document Verification",
-   "heading": null,
-   "posted_date": "2026-12-12",
-   "source": "rssb.rajasthan.gov.in",
-   "link": "https://rssb.rajasthan.gov.in/"
-  },
-  {
    "id": "309eda077f1489c5",
    "body": "UPPSC",
    "section": "Result",
@@ -1708,16 +1678,6 @@
    "posted_date": "2026-12-11",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/A127F8594468463D831C5B7A5DDB6918.pdf"
-  },
-  {
-   "id": "f1c0ad44424f41ac",
-   "body": "RSSB",
-   "section": "Other",
-   "title": "LDC Grade II / Junior Assistant 2026 : Typing Test Instructions & Schedule For Candidates",
-   "heading": null,
-   "posted_date": "2026-12-10",
-   "source": "rssb.rajasthan.gov.in",
-   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1796901648.pdf"
   },
   {
    "id": "e6783a9b960e7fdf",
@@ -2582,6 +2542,16 @@
    "link": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Disability-Test-of-Disabled-VI-DD-OH-Candidates_BPSC-20261207-jb7oeg.pdf"
   },
   {
+   "id": "794561c6437f6246",
+   "body": "RSSB",
+   "section": "Result",
+   "title": "Pre - Primary Education Teacher (NTT) 2018 : Final Recommendation Of 01 Candidate (By Court Order)",
+   "heading": "RSSB Primary Education Teacher Result 2018",
+   "posted_date": "2026-12-07",
+   "source": "rssb.rajasthan.gov.in",
+   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1796626373.pdf"
+  },
+  {
    "id": "3d1453e4a00dbb79",
    "body": "BPSC",
    "section": "Latest Job",
@@ -2661,6 +2631,26 @@
    "posted_date": "2026-12-04",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/7C7BCD5EDE3743C4A893094850C8F563.pdf"
+  },
+  {
+   "id": "f58fe4b50db5ba46",
+   "body": "RSSB",
+   "section": "Other",
+   "title": "Common Eligibility Test(Senior Secondary Level) 2026 : QuestionPaper 02-12-2026 Morning-Shift-3 (56Z)",
+   "heading": null,
+   "posted_date": "2026-12-04",
+   "source": "rssb.rajasthan.gov.in",
+   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1796388302.pdf"
+  },
+  {
+   "id": "eb15a71358f7d506",
+   "body": "RSSB",
+   "section": "Other",
+   "title": "Common Eligibility Test(Senior Secondary Level) 2026 : QuestionPaper 02-12-2026 Evening-Shift-4 (K1K2)",
+   "heading": null,
+   "posted_date": "2026-12-04",
+   "source": "rssb.rajasthan.gov.in",
+   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1796388362.pdf"
   },
   {
    "id": "e6aef8c24f8208fa",
@@ -2793,6 +2783,16 @@
    "link": "https://upessc.up.gov.in/Notice/7d40-9825-44f9-3ff9-66b7.pdf"
   },
   {
+   "id": "705c745c84636a07",
+   "body": "RSSB",
+   "section": "Other",
+   "title": "Common Eligibility Test(Senior Secondary Level) 2026 : QuestionPaper 03-12-2026 Morning-Shift-5 (X16Y)",
+   "heading": null,
+   "posted_date": "2026-12-04",
+   "source": "rssb.rajasthan.gov.in",
+   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1796388427.pdf"
+  },
+  {
    "id": "686da57942eb439d",
    "body": "RPSC",
    "section": "Result",
@@ -2801,6 +2801,16 @@
    "posted_date": "2026-12-04",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/BFDA9EC5E10243CB93044F013BD7A897.pdf"
+  },
+  {
+   "id": "59de2b793f2eb1ba",
+   "body": "RSSB",
+   "section": "Other",
+   "title": "Common Eligibility Test(Senior Secondary Level) 2026 : QuestionPaper 03-12-2026 Evening-Shift-6 (9KK)",
+   "heading": null,
+   "posted_date": "2026-12-04",
+   "source": "rssb.rajasthan.gov.in",
+   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1796388477.pdf"
   },
   {
    "id": "5552541fc766cb20",
@@ -2851,6 +2861,16 @@
    "posted_date": "2026-12-04",
    "source": "rpsc.rajasthan.gov.in",
    "link": "https://rpsc.rajasthan.gov.in/Static/Result/3024A3564E344A8CB378BA6477F97F95.pdf"
+  },
+  {
+   "id": "34134fc0f91605e1",
+   "body": "RSSB",
+   "section": "Other",
+   "title": "Common Eligibility Test(Senior Secondary Level) 2026 : Last Chance of Editing for online application form",
+   "heading": null,
+   "posted_date": "2026-12-04",
+   "source": "rssb.rajasthan.gov.in",
+   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1796439420.pdf"
   },
   {
    "id": "2ebaf6b8270829e0",
@@ -4523,16 +4543,6 @@
    "posted_date": "2026-11-03",
    "source": "upessc.up.gov.in",
    "link": "https://upessc.up.gov.in/Notice/8c13-845f-46b4-9eb3-96b3.pdf"
-  },
-  {
-   "id": "e233f847d4a57249",
-   "body": "RPSC",
-   "section": "Other",
-   "title": "Pickup List Against Non-Joiners for Asst. Agriculture Officer (Non-TSP) - 2018",
-   "heading": null,
-   "posted_date": "2026-11-02",
-   "source": "rpsc.rajasthan.gov.in",
-   "link": "https://rpsc.rajasthan.gov.in/Static/Result/536641618DFE4B6FA98FC92DE6F22F7E.pdf"
   },
   {
    "id": "c5f2622fee9febfe",
