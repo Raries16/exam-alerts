@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2026-12-31T18:43:29+00:00",
+ "generated_at": "2027-01-01T00:32:10+00:00",
  "notifications": [
   {
    "id": "c9ac8da66eb2067f",
@@ -1579,18 +1579,6 @@
    "link": "https://upessc.up.gov.in/Notice/b569-5ce1-4f3e-a917-48ff.pdf"
   },
   {
-   "id": "a6d5a1adad234662",
-   "body": "RCF",
-   "section": "Latest Job",
-   "title": "RCF – Recruitment of Operator (Chemical) Trainee",
-   "heading": "RCF Operator Trainee Recruitment 2026",
-   "posted_date": "2026-12-12",
-   "source": "ibps.in",
-   "link": "https://ibpsreg.ibps.in/rcflocedec26/",
-   "applications_open": "2026-12-12",
-   "last_date": "2026-12-31"
-  },
-  {
    "id": "956b757709d83f26",
    "body": "RSSB",
    "section": "Other",
@@ -1842,14 +1830,14 @@
    "link": "https://nta.gov.in/cms/uploads/Public_Notice_Extension_of_Last_Date_for_Empanelment_of_Observers_and_Examination_Centres_for_n_TA_Examination_a65aab0fa6.pdf"
   },
   {
-   "id": "79ec0a63ef06426e",
-   "body": "NSEL",
+   "id": "a6d5a1adad234662",
+   "body": "RCF",
    "section": "Latest Job",
-   "title": "NSEL – Direct Recruitment of Various Posts",
-   "heading": "NSEL Direct Various Posts Recruitment 2026",
+   "title": "RCF – Recruitment of Operator (Chemical) Trainee",
+   "heading": "RCF Operator Trainee Recruitment 2026",
    "posted_date": "2026-12-09",
    "source": "ibps.in",
-   "link": "https://ibpsreg.ibps.in/nseclnove26/",
+   "link": "https://ibpsreg.ibps.in/rcflocedec26/",
    "applications_open": "2026-12-09",
    "last_date": "2027-01-08"
   },
