@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "generated_at": "2027-01-01T16:44:35+00:00",
+ "generated_at": "2027-01-02T04:33:58+00:00",
  "notifications": [
   {
    "id": "cf78e2311ff0986b",
@@ -23,6 +23,16 @@
    "link": "https://upsssc.gov.in/ViewPdf.aspx?fqzFouj/ZhcgZ4SiUQeye63xoyXKVD4qmOynLAMm/sg="
   },
   {
+   "id": "5fb145cf03972c62",
+   "body": "RSSB",
+   "section": "Other",
+   "title": "Contractual Teaching Associate (Raj-CES) 2026 : Order Regarding Additional Last Chance for Editing Online Application Form",
+   "heading": null,
+   "posted_date": "2027-01-01",
+   "source": "rssb.rajasthan.gov.in",
+   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1798825655.pdf"
+  },
+  {
    "id": "5eea3d886475bf89",
    "body": "UPSSSC",
    "section": "Admit Card",
@@ -42,16 +52,6 @@
    "source": "uppsc.up.nic.in",
    "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagniDokPPNHWOFyIMVRiUUwS",
    "first_seen": true
-  },
-  {
-   "id": "158f436562840839",
-   "body": "RSSB",
-   "section": "Other",
-   "title": "Contractual Teaching Associate (Raj-CES) 2026 : Order Regarding Additional Last Chance for Editing Online Application Form",
-   "heading": null,
-   "posted_date": "2027-01-01",
-   "source": "rssb.rajasthan.gov.in",
-   "link": "https://rssb.rajasthan.gov.in/storage/news_item/1798808609.pdf"
   },
   {
    "id": "108ed097286c43d4",
